@@ -33,8 +33,6 @@ All PHP files must include a closing tag.
 ***
 <a name="indentation"/>
 ### Indentation
-Use One True Brace (1TBS) indenting ([WIKI](http://en.wikipedia.org/wiki/Indent_style#Variant:_1TBS))
-
 PHP files must be indented using the TAB character. 4 space tabs are not supported.
 
 HTML in template files (.tpl) must be indented using 2 spaces, not 4 spaces or TABS. JavaScript must be indented using the TAB character.
@@ -97,8 +95,9 @@ After the closing PHP tag it is extremely important to remove any white space.
 <a name="new-lines"/>
 ### New Lines
 
-Curly braces do not go onto a new line, they will always have a space before and be on the same line.
+Opening curly braces do not go onto a new line, they will always have a space before and be on the same line.
 
+1 True Brace Style (1TBS) ([WIKI](http://en.wikipedia.org/wiki/Indent_style#Variant:_1TBS))
 ###### Correct:
 ```
 if ($my_example == 1) {
@@ -106,6 +105,8 @@ if ($my_example == 1) {
 class ModelExampleExample extends Model {
 
 public function addExample() {
+
+} else {
 ```
 ###### Incorrect:
 ```
@@ -116,6 +117,10 @@ class ModelExampleExample extends Model
 {
 
 public function addExample()
+{
+
+}
+else
 {
 ```
 
