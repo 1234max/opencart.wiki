@@ -25,7 +25,7 @@ Short PHP opening tags and ASP tags are not supported. The characters should be 
 <?php
 ```
 
-All PHP files must include a closing tag.
+All PHP files must include a closing tag for versions before 2.0. PHP files in and after 2.0 will no longer have a closing tag.
 ```
 ?>
 ```
