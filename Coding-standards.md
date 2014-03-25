@@ -10,6 +10,7 @@
 * [PHP variable naming](#php-variable-naming)
 * [User defined constants](#user-constants)
 * [PHP constants](#php-constants)
+* [HTML / CSS rules](#html-css)
 
 <a name="file-types"/>
 ### File types & encoding
@@ -204,4 +205,17 @@ $my_var = true;
 ###### Incorrect:
 ```
 $my_var = TRUE;
+```
+***
+<a name="html-css"/>
+### HTML / CSS rules
+Class names and id's should be hyphenated and not use an underscore
+
+###### Correct:
+```
+class="my-class"
+```
+###### Incorrect:
+```
+class="my_class"
 ```
