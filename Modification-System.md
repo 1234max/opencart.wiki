@@ -113,8 +113,6 @@ Using braces
 
 This is the search text.
 
-Attributes:
-
 trim="true|false"
 Weather to trim the search string.
 
@@ -128,6 +126,27 @@ Offset of the search
 limit="(Number)"
 the number of 
 
+Example:
+
+```
+<?xml version="1.0" encoding="utf-8"?>
+<modification>
+    <name>Regex Example</name>
+    <version>1.0</version>
+    <author>OpenCart Ltd</author>
+    <link>http://www.opencart.com</link>
+    <file path="system/{engine,library}/{action,loader,config,language}*.php">
+        <operation>
+            <search regex="true"><![CDATA[
+            ~(require|include)(_once)?\(([^)]+)~
+            ]]></search>
+            <add><![CDATA[
+            $1$2(modification($3)
+            ]]></add>
+        </operation>
+    </file>
+</modification>
+```
 
 #### Add
 
