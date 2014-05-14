@@ -92,6 +92,7 @@ Example OCMOD file:
 #### File
 
 The modification system uses PHP function glob with the BRACE flag
+
 http://hk1.php.net/manual/en/function.glob.php
 
 Example:  
