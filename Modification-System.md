@@ -114,18 +114,18 @@ This is the search text.
 
 Attributes:
 
-trim
+trim="true|false"
 Weather to trim the search string.
 
-Allowed options are true|false
-
-offset
+regex="true|false"
 Offset of the search
 
+
+offset="(Number)"
+Offset of the search
+
+limit="(Number)"
 the number of 
-
-limit
-
 
 
 #### Add
@@ -133,8 +133,8 @@ limit
 The text to be replaced with
 
 Attributes:
- - Position
-options Replace| Before | After
+Position="Replace|Before|After"
+
 
 
 
