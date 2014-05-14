@@ -120,15 +120,22 @@ Search code
 * offset="(number)"
 * limit="(Number)"
 
-If regex is set to true you can not use trim, offset on the search tag and you can not will 
-
-Offset (Number)
-Offset of the search
-
-
-the number of 
+##### Trim
 
 Trim the search string.
+
+##### Regex
+
+If regex is set to true you can not use trim, offset on the search tag and you can not will 
+
+##### Offset
+
+Offset 
+
+
+
+
+
 
 
 Example:
