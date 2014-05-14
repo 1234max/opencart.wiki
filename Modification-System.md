@@ -165,9 +165,13 @@ lorem ifoopsum foo lor foor ipsum foo dolor foo
 ^1      ^2      ^3         ^4        ^5
 ```
 	
-run: s/\(.\{-}\zsfoo\)\{3}/bar/
+Run: 
+
+```
+s/\(.\{-}\zsfoo\)\{3}/bar/
+```
 	
-to get:
+Result:
 
 ```	
 lorem ifoopsum foo lor barr ipsum foo dolor foo
