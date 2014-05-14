@@ -189,8 +189,8 @@ lorem ifoopsum foo lor barr ipsum foo dolor foo
 
 You can find more information about the regular expression PHP function OCMOD uses can be found here:
 
-* http://hk2.php.net/manual/en/function.preg-replace.php
+http://hk2.php.net/manual/en/function.preg-replace.php
 
 More information about regular expression can be found here:
 
-* http://www.regular-expressions.info
+http://www.regular-expressions.info
