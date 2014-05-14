@@ -19,9 +19,9 @@
             $1$2(modification($3)]]>
             </add>
         </operation>
-  </file>
-  <file name="catalog/controller/common/home.php">
-	<operation>
+    </file>
+    <file name="catalog/controller/common/home.php">
+        <operation>
       <search>
         <![CDATA[$data['column_left'] = $this->load->controller('common/column_left');]]>
       </search>
