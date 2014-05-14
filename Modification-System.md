@@ -6,7 +6,7 @@ If a OCMOD is developed correctly it can modify how a users OpenCart store works
 
 OCMOD is based upon Qphoria's VQMOD system.
 
-### Differences between OpenCart OCMOD and VQMOD
+### Differences between OCMOD and VQMOD
 
 OCMOD was created as a simplified cut down version of VQMOD.
 
