@@ -6,7 +6,7 @@ If a OCMOD is developed correctly it can modify how a users OpenCart store works
 
 OCMOD is based upon Qphoria's VQMOD system.
 
-#### Differences between OpenCart OCMOD and VQMOD
+### Differences between OpenCart OCMOD and VQMOD
 
 OCMOD was created as a simplified cut down version of VQMOD.
 
@@ -37,7 +37,7 @@ install.php
 
 ## XML
  
-#### Example OCMOD file
+### Example OCMOD file
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -71,7 +71,7 @@ install.php
 ### Tags
 
 
-### file
+#### file
 
 The modification system uses PHP function glob with the BRACE flag
 http://hk1.php.net/manual/en/function.glob.php
@@ -90,17 +90,17 @@ Using braces
 <file name="system/{engine,library}/{action,loader,config,language}*.php">
 ```
 
-### Replace
+#### Replace
 
-### Before
+#### Before
 
-### After
+#### After
 
-### Offset
+#### Offset
 
-### Limit
+#### Limit
 
-### Regex
+#### Regex
 If you use regex you can not use attributes position, trim or offset as these are handled by the regular expression code you write. The limit attribute is still available though is still available though.
 
 Example:
