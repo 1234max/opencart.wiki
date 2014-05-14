@@ -2,7 +2,7 @@
 
 OCMOD is a system that allows store owners to be able to modify their store by uploading a compressed file that contains XML, SQL and PHP files.
 
-If a OCMOD is developeed correctly it can modify how a users OpenCart store works without changing any of the core files. This means that if a modification is removed none of the original OpenCart files need to be restored or fixed.
+If a OCMOD is developed correctly it can modify how a users OpenCart store works without changing any of the core files. This means that if a modification is removed none of the original OpenCart files need to be restored or fixed.
 
 OCMOD is based upon Qphoria's VQMOD system.
 
@@ -14,7 +14,10 @@ VQMOD project home page can be found here:
 
 https://code.google.com/p/vqmod/
 
-Feature VQMOD OCMOD
+Feature      VQMOD OCMOD
+Replace      Yes   Yes 
+ignoreif     Yes   No
+
 
 ## File Structure
 
