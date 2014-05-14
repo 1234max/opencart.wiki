@@ -19,7 +19,11 @@ Replace      Yes   Yes
 ignoreif     Yes   No
 
 
-## File Structure
+## OCMOD Files
+
+To upload a OCMOD file the file extension must be either .ocmod.zip or .xml. This is to avoid none opencart modification files from being uploaded to a store users admin. 
+
+File Structure
 
 upload/ files to be uploaded
 install.sql
