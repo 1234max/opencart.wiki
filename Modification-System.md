@@ -113,16 +113,18 @@ Using braces
 
 This is the search text.
 
-trim="true|false"
-Weather to trim the search string.
+Trim (true|false)
+
+Trim the search string.
 
 Regex (true|false)
+
 If regex is set to true you can not use trim, offset on the search tag and you can not will 
 
-offset="(Number)"
+Offset (Number)
 Offset of the search
 
-limit="(Number)"
+Limit (Number)
 the number of 
 
 Example:
