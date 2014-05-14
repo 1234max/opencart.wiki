@@ -89,22 +89,6 @@ This is the file that creates a virtual copy of any files that require changes. 
 
 #### Tags
 
-
-modification
-* name
-* version
-* author
-* link
-* file
-* * name
-* operation
-* search
-* * trim
-* * offset
-* * limit
-* add
-* * position
-
 ##### File
 
 The modification system uses PHP function glob with the BRACE flag
@@ -124,11 +108,23 @@ Using braces
 <file name="system/{engine,library}/{action,loader,config,language}*.php">
 ```
 
+##### Search
+
+
+Attributes
+
+##### Add
+
+Attribute:
+
+Position
+
 ##### Replace
 
-##### Before
+###### Before
 
-##### After
+###### After
+
 
 ##### Offset
 
