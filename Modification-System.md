@@ -161,7 +161,26 @@ The text to be replaced with
 
 * position="(Replace|Before|After)"
 
-
+Example
+```
+<?xml version="1.0" encoding="utf-8"?>
+<modification>
+    <name>Modification Default</name>
+    <version>1.0</version>
+    <author>OpenCart Ltd</author>
+    <link>http://www.opencart.com</link>
+    <file path="catalog/controller/common/home.php">
+        <operation>
+            <search trim="true|false" offset="1" limit="2"><![CDATA[
+            $data['column_left'] = $this->load->controller('common/column_left');
+            ]]></search>
+            <add position="Replace|Before|After"><![CDATA[
+            test123
+            ]]></add>
+        </operation>
+    </file>  
+</modification>
+```
 
 ##### Regex
 
