@@ -164,10 +164,7 @@ Example:
 </modification>
 ```
 
-
-Regex does not require offset to match items
-
-So if, for example, you want to change the 3rd 'foo' to 'bar' on the following line:
+If, for example, you want to change the 3rd 'foo' to 'bar' on the following line:
 
 ```
 lorem ifoopsum foo lor foor ipsum foo dolor foo
