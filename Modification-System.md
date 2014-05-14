@@ -2,6 +2,9 @@
 
 #### Differences between OpenCart OCMOD and VQMOD
 
+OCMOD was created as a simplified cut down version of VQMOD.
+
+ 
 #### Example VQMOD file
 
 ```
