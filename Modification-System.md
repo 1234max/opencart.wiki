@@ -10,7 +10,7 @@ OCMOD is based upon Qphoria's VQMOD system.
 
 OCMOD was created as a simplified cut down version of VQMOD.
 
-Syntax Differences    
+Feature Differences    
 
 **Has** 
 
