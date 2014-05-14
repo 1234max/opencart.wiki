@@ -55,6 +55,10 @@ If the modification requires any custom PHP code.
 
 #### install.xml
 
+The XML modifcation file. This is the file that creates a virtual copy of any files that require changes. Use this system instead of modifying any default installation files. Multiple modifications can be applied to the same file.
+
+You can view the documentation for this system below.
+
 ### XML
  
 #### Example OCMOD file
