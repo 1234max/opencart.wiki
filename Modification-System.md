@@ -131,20 +131,20 @@ Example:
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <modification>
-    <name>Regex Example</name>
+    <name>Modification Default</name>
     <version>1.0</version>
     <author>OpenCart Ltd</author>
     <link>http://www.opencart.com</link>
-    <file path="system/{engine,library}/{action,loader,config,language}*.php">
+    <file path="catalog/controller/common/home.php">
         <operation>
-            <search regex="true"><![CDATA[
-            ~(require|include)(_once)?\(([^)]+)~
+            <search><![CDATA[
+            $data['column_left'] = $this->load->controller('common/column_left');
             ]]></search>
-            <add><![CDATA[
-            $1$2(modification($3)
+            <add position="replace"><![CDATA[
+            test123
             ]]></add>
         </operation>
-    </file>
+    </file>  
 </modification>
 ```
 
