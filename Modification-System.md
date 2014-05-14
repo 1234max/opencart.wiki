@@ -2,10 +2,12 @@
 
 ## Replace
 
-Before
+## Before
 
-After
+## After
 
-offset
+## Offset
 
-limit
+## Limit
+
+## Regex
