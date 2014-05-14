@@ -114,14 +114,68 @@ This is the search text.
 
 Attributes
 regexs
+
+##### Regex
+If you use regex you can not use attributes position, trim or offset as these are handled by the regular expression code you write. The limit attribute is still available.
+
+Example:
+
+```
+<?xml version="1.0" encoding="utf-8"?>
+<modification>
+    <name>Regex Example</name>
+    <version>1.0</version>
+    <author>OpenCart Ltd</author>
+    <link>http://www.opencart.com</link>
+    <file name="system/{engine,library}/{action,loader,config,language}*.php">
+        <operation>
+            <search regex="true"><![CDATA[
+            ~(require|include)(_once)?\(([^)]+)~
+            ]]></search>
+            <add><![CDATA[
+            $1$2(modification($3)
+            ]]></add>
+        </operation>
+    </file>
+</modification>
+```
+
+
+Regex does not require offset to match items
+
+So if, for example, you want to change the 3rd 'foo' to 'bar' on the following line:
+
+```
+lorem ifoopsum foo lor foor ipsum foo dolor foo
+^1      ^2      ^3         ^4        ^5
+```
+	
+Run: 
+
+```
+s/\(.\{-}\zsfoo\)\{3}/bar/
+```
+	
+Result:
+
+```	
+lorem ifoopsum foo lor barr ipsum foo dolor foo
+^1      ^2      ^3=bar     ^4        ^5
+```
+
+You can find more information about the regular expression PHP function OCMOD uses for here:
+
+* http://hk2.php.net/manual/en/function.preg-replace.php
+* http://www.regular-expressions.info
+
+
 trim
 offset
 limit
 
 ##### Add
 
-Attribute:
-Position
+##### Position
 
 ##### Replace
 
@@ -130,9 +184,7 @@ Position
 ###### After
 
 
-##### Offset
 
-##### Limit
 
 ##### Regex
 If you use regex you can not use attributes position, trim or offset as these are handled by the regular expression code you write. The limit attribute is still available.
