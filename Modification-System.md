@@ -128,19 +128,19 @@ Example:
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <modification>
-  <name>Modification Default</name>
-  <version>1.0</version>
-  <author>OpenCart Ltd</author>
-  <link>http://www.opencart.com</link>
-  <file name="system/{engine,library}/{action,loader,config,language}*.php">
-      <operation>
-          <search type="regex"><![CDATA[
-          ~(require|include)(_once)?\(([^)]+)~
-          ]]></search>
-          <add><![CDATA[
-          $1$2(modification($3)
-          ]]></add>
-      </operation>
+    <name>Regex Example</name>
+    <version>1.0</version>
+    <author>OpenCart Ltd</author>
+    <link>http://www.opencart.com</link>
+    <file name="system/{engine,library}/{action,loader,config,language}*.php">
+        <operation>
+            <search type="regex"><![CDATA[
+            ~(require|include)(_once)?\(([^)]+)~
+            ]]></search>
+            <add><![CDATA[
+            $1$2(modification($3)
+            ]]></add>
+        </operation>
     </file>
 </modification>
 ```
