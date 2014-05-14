@@ -111,13 +111,14 @@ Using braces
 
 #### Search
 
-This is the search text.
+Search code
 
 Allowed Attributes
+
 * trim="(true|false)"
 * regex="(true|false)"
 * offset="(number)"
-* Limit="(Number)"
+* limit="(Number)"
 
 If regex is set to true you can not use trim, offset on the search tag and you can not will 
 
@@ -156,7 +157,9 @@ Example:
 
 The text to be replaced with
 
-Position (Replace | Before | After)
+Allowed Attributes
+
+* position="(Replace|Before|After)"
 
 
 
