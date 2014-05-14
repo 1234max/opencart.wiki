@@ -2,10 +2,8 @@
 
 `<?xml version="1.0" encoding="utf-8"?>
 <modification>
-  <name>
-    <![CDATA[Modification Default]]>
-  </name>
-  <version>
+    <name><![CDATA[Modification Default]]></name>
+    <version>
     <![CDATA[1.0]]>
   </version>
   <author>
