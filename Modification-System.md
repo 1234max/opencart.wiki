@@ -59,7 +59,7 @@ install.xml
 ### Tags
 
 
-## Files
+### file
 
 The modification system uses PHP function glob with the BRACE flag
 http://hk1.php.net/manual/en/function.glob.php
