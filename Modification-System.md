@@ -113,17 +113,18 @@ Using braces
 This is the search text.
 
 Attributes:
- - trim
+
+trim
 Weather to trim the search string.
 
-options true|false
+Allowed options are true|false
 
- - offset
-If the search 
+offset
+Offset of the search
 
 the number of 
 
- - limit
+limit
 
 
 
