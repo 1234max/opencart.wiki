@@ -1,6 +1,7 @@
 ## Getting Started
 
-```<?xml version="1.0" encoding="utf-8"?>
+```
+<?xml version="1.0" encoding="utf-8"?>
 <modification>
     <name>Modification Default></name>
     <version>1.0</version>
