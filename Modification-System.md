@@ -12,10 +12,10 @@ OCMOD was created as a simplified cut down version of VQMOD.
 
 Syntax Differences    
 
-Has 
+**Has** 
 Replace, Before, After
 
-Missing
+**Missing**
 ignoreif, log
 
 
