@@ -118,7 +118,7 @@ Search code
 * trim="(true|false)"
 * regex="(true|false)"
 * offset="(number)"
-* limit="(Number)"
+* limit="(number)"
 
 ##### Trim
 
@@ -126,7 +126,7 @@ Trim the search string.
 
 ##### Regex
 
-If regex is set to true you can not use trim, offset on the search tag and you can not will 
+If regex is set to true you can not use trim, offset on the search tag and you can not use the position attribute on the add tag. 
 
 ##### Offset
 
