@@ -137,7 +137,7 @@ Example:
     <link>http://www.opencart.com</link>
     <file path="catalog/controller/common/home.php">
         <operation>
-            <search><![CDATA[
+            <search trim="true|false" offset="1" limit="2"><![CDATA[
             $data['column_left'] = $this->load->controller('common/column_left');
             ]]></search>
             <add position="replace"><![CDATA[
