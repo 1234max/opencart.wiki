@@ -91,15 +91,21 @@ This is the file that creates a virtual copy of any files that require changes. 
 
 
 modification
-name
-version
-author
-link
-file
-operation
-search
+* name
+* version
+* author
+* link
+* file
+* * name
+* operation
+* search
+* * trim
+* * offset
+* * limit
+* add
+* * position
 
-##### file
+##### File
 
 The modification system uses PHP function glob with the BRACE flag
 http://hk1.php.net/manual/en/function.glob.php
