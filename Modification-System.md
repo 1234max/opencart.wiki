@@ -51,6 +51,6 @@ Using braces
 ### Limit
 
 ### Regex
-If you use regex you can not use attributes position, trim or offset as these are handled by the regular expression code you write. limit is still available though.
+If you use regex you can not use attributes position, trim or offset as these are handled by the regular expression code you write. The limit attribute is still available though is still available though.
 
 Example:
