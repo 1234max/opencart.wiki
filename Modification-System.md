@@ -14,7 +14,7 @@ Syntax Differences
 
 **Has** 
 
-Replace, Before, After
+Replace, Before, After, Regex, Offset, Limit
 
 **Missing**
 
