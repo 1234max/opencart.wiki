@@ -1,0 +1,36 @@
+# Getting Started
+
+## Replace
+
+`<?xml version="1.0" encoding="utf-8"?>
+<modification>
+  <name>
+    <![CDATA[Modification Default]]>
+  </name>
+  <version>
+    <![CDATA[1.0]]>
+  </version>
+  <author>
+    <![CDATA[http://www.opencart.com]]>
+  </author>
+  <file name="system/{engine,library}/{action,loader,config,language}*.php">
+	<operation>
+      <search type="regex">
+        <![CDATA[~(require|include)(_once)?\(([^)]+)~]]>
+      </search>
+      <add position="replace">
+        <![CDATA[$1$2(modification($3)]]>
+      </add>
+    </operation>
+  </file>
+  <file name="catalog/controller/common/home.php">
+	<operation>
+      <search>
+        <![CDATA[$data['column_left'] = $this->load->controller('common/column_left');]]>
+      </search>
+      <add position="replace">
+        <![CDATA[test123]]>
+      </add>
+    </operation>
+  </file>  
+</modification>`
