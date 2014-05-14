@@ -167,3 +167,8 @@ Result:
 lorem ifoopsum foo lor barr ipsum foo dolor foo
 ^1      ^2 ^3=bar     ^4        ^5
 ```
+
+You can find more information about the PHP function OCMOD uses for Regular expression here:
+
+* http://hk2.php.net/manual/en/function.preg-replace.php
+* http://www.regular-expressions.info
