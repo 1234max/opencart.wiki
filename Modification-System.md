@@ -74,7 +74,7 @@ This is the file that creates a virtual copy of any files that require changes. 
     <version>1.0</version>
     <author>OpenCart Ltd</author>
     <link>http://www.opencart.com</link>
-    <file name="catalog/controller/common/home.php">
+    <file path="catalog/controller/common/home.php">
         <operation>
             <search><![CDATA[
             $data['column_left'] = $this->load->controller('common/column_left');
@@ -99,13 +99,13 @@ Example:
 Direct access
 
 ```
-<file name="catalog/controller/common/home.php">
+<file path="catalog/controller/common/home.php">
 ```
 
 Using braces
 
 ```
-<file name="system/{engine,library}/{action,loader,config,language}*.php">
+<file path="system/{engine,library}/{action,loader,config,language}*.php">
 ```
 
 #### Search
@@ -150,7 +150,7 @@ Example:
     <version>1.0</version>
     <author>OpenCart Ltd</author>
     <link>http://www.opencart.com</link>
-    <file name="system/{engine,library}/{action,loader,config,language}*.php">
+    <file path="system/{engine,library}/{action,loader,config,language}*.php">
         <operation>
             <search regex="true"><![CDATA[
             ~(require|include)(_once)?\(([^)]+)~
