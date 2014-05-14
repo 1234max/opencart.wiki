@@ -165,7 +165,7 @@ Result:
 
 ```	
 lorem ifoopsum foo lor barr ipsum foo dolor foo
-^1      ^2 ^3=bar     ^4        ^5
+^1      ^2      ^3=bar     ^4        ^5
 ```
 
 You can find more information about the regular expression PHP function OCMOD uses for here:
