@@ -99,3 +99,19 @@ Using braces
 If you use regex you can not use attributes position, trim or offset as these are handled by the regular expression code you write. The limit attribute is still available though is still available though.
 
 Example:
+
+										/*
+										Regex does not require offset to match items
+	
+										So if, for example, you want to change the 3rd 'foo' to 'bar' on the following line:
+	
+										lorem ifoopsum foo lor foor ipsum foo dolor foo
+											   ^1      ^2      ^3         ^4        ^5
+	
+										run: s/\(.\{-}\zsfoo\)\{3}/bar/
+	
+										to get:
+	
+										lorem ifoopsum foo lor barr ipsum foo dolor foo
+											   ^1      ^2      ^3=bar     ^4        ^5
+										*/
