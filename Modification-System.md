@@ -110,13 +110,17 @@ Using braces
 
 ##### Search
 
+This is the search text.
 
 Attributes
+regexs
+trim
+offset
+limit
 
 ##### Add
 
 Attribute:
-
 Position
 
 ##### Replace
