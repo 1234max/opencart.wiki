@@ -1,8 +1,8 @@
-# Getting Started
+= Getting Started
 
-## Replace
+** = Replace
 
-`<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <modification>
   <name>
     <![CDATA[Modification Default]]>
@@ -19,7 +19,7 @@
         <![CDATA[~(require|include)(_once)?\(([^)]+)~]]>
       </search>
       <add position="replace">
-        <![CDATA[$1$2(modification($3)]]>
+        <![CDATA[(modification()]]>
       </add>
     </operation>
   </file>
@@ -33,4 +33,4 @@
       </add>
     </operation>
   </file>  
-</modification>`
+</modification>
