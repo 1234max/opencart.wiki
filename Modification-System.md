@@ -16,7 +16,11 @@ https://code.google.com/p/vqmod/
 
 Feature VQMOD OCMOD
 
-## Files
+## File Structure
+
+upload/ files to be uploaded
+install.sql
+install.xml
 
 
 ## XML
