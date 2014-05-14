@@ -1,5 +1,7 @@
 ## Getting Started
 
+#### Differences between OpenCart OCMOD and VQMOD
+
 #### Example VQMOD file
 
 ```
