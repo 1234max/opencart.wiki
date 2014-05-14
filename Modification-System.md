@@ -1,11 +1,13 @@
 #### Introduction
 
+OCMOD is a system that allows store owners to be able to modify their store by uploading a compressed file that contains XML, SQL and PHP files.
+
 #### Differences between OpenCart OCMOD and VQMOD
 
 OCMOD was created as a simplified cut down version of VQMOD.
 
  
-#### Example VQMOD file
+#### Example OCMOD file
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
