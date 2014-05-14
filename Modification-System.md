@@ -138,10 +138,7 @@ Position="Replace|Before|After"
 
 
 
-
-
 ##### Regex
-If you use regex you can not use attributes position, trim or offset as these are handled by the regular expression code you write. The limit attribute is still available.
 
 Example:
 
@@ -164,6 +161,8 @@ Example:
     </file>
 </modification>
 ```
+
+If you use regex you can not use attributes position, trim or offset as these are handled by the regular expression code you write. The limit attribute is still available.
 
 If, for example, you want to change the 3rd 'foo' to 'bar' on the following line:
 
