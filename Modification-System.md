@@ -155,11 +155,13 @@ Example:
 
 #### Add
 
-The text to be replaced with
+The code to replace the search with. 
 
 **Allowed Attributes**
 
-* position="(Replace|Before|After)"
+* position="(Replace|Before|After)" 
+
+(note position can not be used if regex is set to true in the search attribute).
 
 Example
 ```
