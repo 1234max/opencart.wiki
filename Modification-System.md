@@ -20,15 +20,12 @@ Replace, Before, After
 
 ignoreif, log
 
-
-
-
 VQMOD project home page can be found here:
 https://code.google.com/p/vqmod/
 
 ## OCMOD Files
 
-To upload a OCMOD file the file extension must be either .ocmod.zip or .xml. This is to avoid none opencart modification files from being uploaded to a store users admin. 
+To upload a OCMOD file the file extension must be either .ocmod.zip or .xml. This is to avoid none OCMOD files from being uploaded to a store users admin. 
 
 ### File Structure
 
