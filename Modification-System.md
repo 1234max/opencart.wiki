@@ -113,7 +113,7 @@ Using braces
 
 Search code
 
-Allowed Attributes
+**Allowed Attributes**
 
 * trim="(true|false)"
 * regex="(true|false)"
@@ -157,7 +157,7 @@ Example:
 
 The text to be replaced with
 
-Allowed Attributes
+**Allowed Attributes**
 
 * position="(Replace|Before|After)"
 
