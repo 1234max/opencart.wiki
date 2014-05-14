@@ -36,6 +36,9 @@ OCMOD was created as a simplified cut down version of VQMOD.
 </modification>
 ```
 
+### Tags
+
+
 ## Files
 
 The modification system uses PHP function glob with the BRACE flag
