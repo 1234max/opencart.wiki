@@ -32,11 +32,13 @@ http://hk1.php.net/manual/en/function.glob.php
 
 Example:  
 
-Direct access 
+Direct access
+
 `<file name="catalog/controller/common/home.php">`
 
- Using braces
- `<file name="system/{engine,library}/{action,loader,config,language}*.php">`
+Using braces
+
+`<file name="system/{engine,library}/{action,loader,config,language}*.php">`
 
 ### Replace
 
