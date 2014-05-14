@@ -116,9 +116,8 @@ This is the search text.
 trim="true|false"
 Weather to trim the search string.
 
-regex="true|false"
-Offset of the search
-
+Regex (true|false)
+If regex is set to true you can not use trim, offset on the search tag and you can not will 
 
 offset="(Number)"
 Offset of the search
