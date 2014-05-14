@@ -170,7 +170,7 @@ Example:
     <link>http://www.opencart.com</link>
     <file path="system/{engine,library}/{action,loader,config,language}*.php">
         <operation>
-            <search regex="true"><![CDATA[
+            <search regex="true" limit="3"><![CDATA[
             ~(require|include)(_once)?\(([^)]+)~
             ]]></search>
             <add><![CDATA[
