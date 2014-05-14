@@ -103,7 +103,7 @@ Direct access
 <file path="catalog/controller/common/home.php">
 ```
 
-Using braces
+Using braces allows for selecting multiple files and not having to repeat the code operation multiple times.
 
 ```
 <file path="system/{engine,library}/{action,loader,config,language}*.php">
