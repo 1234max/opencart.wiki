@@ -34,11 +34,14 @@ For a OCMOD file to be uploaded the file extension must be either .ocmod.zip or 
 
 ### File Structure
 
-This is and example file structure for OCMOD compressed files.
+Example file structure for OCMOD compressed files.
  
 upload/
+
 install.sql
+
 install.xml
+
 install.php
 
 #### upload/
