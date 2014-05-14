@@ -10,7 +10,7 @@ OCMOD is based upon Qphoria's VQMOD system.
 
 OCMOD was created as a simplified cut down version of VQMOD.
 
-Feature Differences    
+Feature Differences
 
 **Has** 
 
@@ -19,6 +19,8 @@ Replace, Before, After, Regex, Offset, Limit
 **Missing**
 
 ignoreif, log
+
+You should check the XML section of the documentation to see OCMODS full feature list.
 
 VQMOD project home page can be found here:
 
