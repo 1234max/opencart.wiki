@@ -36,16 +36,18 @@ For a OCMOD file to be uploaded the file extension must be either .ocmod.zip or 
 
 Example file structure for OCMOD compressed files.
  
-* upload/
+* upload
 * install.sql
 * install.xml
 * install.php
 
-#### upload/
+#### upload
 
 All files under this directory will be uploaded to the to install directory of your opencart installation.
 
 #### install.sql
+
+
 
 #### install.xml
 
