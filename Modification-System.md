@@ -132,11 +132,9 @@ If regex is set to true you can not use trim, offset on the search tag and you c
 
 Offset 
 
+##### Limit
 
-
-
-
-
+Limit
 
 Example:
 
