@@ -1,4 +1,4 @@
-## Getting Started
+#### Introduction
 
 #### Differences between OpenCart OCMOD and VQMOD
 
