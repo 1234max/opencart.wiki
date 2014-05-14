@@ -54,9 +54,9 @@ Add any create, drop, insert and update SQL quires here.
 #### install.php
 
 
-## XML
+### XML
  
-### Example OCMOD file
+#### Example OCMOD file
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
