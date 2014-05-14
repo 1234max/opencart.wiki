@@ -113,11 +113,11 @@ Using braces
 
 This is the search text.
 
-Trim (true|false)
+Trim (true | false)
 
 Trim the search string.
 
-Regex (true|false)
+Regex (true | false)
 
 If regex is set to true you can not use trim, offset on the search tag and you can not will 
 
