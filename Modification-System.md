@@ -112,20 +112,23 @@ Using braces
 
 This is the search text.
 
-Attributes
+Attributes:
  - trim
  - offset
  - limit
 
-##### Add
+#### Add
 
-###### Position
+The text to be replaced with
 
-##### Replace
+Attributes:
+ - Position
 
-###### Before
+ - Replace
 
-###### After
+ - Before
+
+ - After
 
 
 
