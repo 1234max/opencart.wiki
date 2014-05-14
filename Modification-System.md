@@ -61,11 +61,11 @@ The XML modification file.
 
 You can view the documentation for this system below.
 
-### XML
+## XML
 
 This is the file that creates a virtual copy of any files that require changes. Use this system instead of overwriting any default installation files. Multiple modifications can be applied to the same file.
  
-#### Example OCMOD file
+### Example OCMOD file
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -87,9 +87,9 @@ This is the file that creates a virtual copy of any files that require changes. 
 </modification>
 ```
 
-#### Tags
+### Tags
 
-##### File
+#### File
 
 The modification system uses PHP function glob with the BRACE flag
 http://hk1.php.net/manual/en/function.glob.php
@@ -108,7 +108,7 @@ Using braces
 <file name="system/{engine,library}/{action,loader,config,language}*.php">
 ```
 
-##### Search
+#### Search
 
 This is the search text.
 
