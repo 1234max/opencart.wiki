@@ -47,6 +47,11 @@ All files under this directory will be uploaded to the to install directory of y
 
 #### install.sql
 
+#### install.xml
+
+#### install.php
+
+
 ## XML
  
 ### Example OCMOD file
