@@ -97,7 +97,7 @@ http://hk1.php.net/manual/en/function.glob.php
 
 Example:  
 
-Direct access
+Direct file path.
 
 ```
 <file path="catalog/controller/common/home.php">
