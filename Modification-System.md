@@ -27,6 +27,15 @@
 
 ## Files
 
+ * Description: System uses PHP function glob with the BRACE flag
+ * http://hk1.php.net/manual/en/function.glob.php
+ * Example:  
+ * 
+ * Direct access 
+ * <file name="catalog/controller/common/home.php">
+ *
+ * Using braces
+ * <file name="system/{engine,library}/{action,loader,config,language}*.php">
 
 ### Replace
 
