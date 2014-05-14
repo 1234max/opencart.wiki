@@ -1,13 +1,13 @@
 ## Getting Started
 
-## Replace
+### Replace
 
-## Before
+### Before
 
-## After
+### After
 
-## Offset
+### Offset
 
-## Limit
+### Limit
 
-## Regex
+### Regex
