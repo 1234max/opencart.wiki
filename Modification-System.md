@@ -1,4 +1,4 @@
-#### Introduction
+## Introduction
 
 OCMOD is a system that allows store owners to be able to modify their store by uploading a compressed file that contains XML, SQL and PHP files.
 
