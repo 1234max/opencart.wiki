@@ -1,5 +1,6 @@
 ## Getting Started
 
+``
 <?xml version="1.0" encoding="utf-8"?>
 <modification>
   <name>
@@ -11,8 +12,9 @@
   <author>
     <![CDATA[http://www.opencart.com]]>
   </author>
+
   <file name="system/{engine,library}/{action,loader,config,language}*.php">
-	<operation>
+  <operation>
       <search type="regex">
         <![CDATA[~(require|include)(_once)?\(([^)]+)~]]>
       </search>
@@ -31,9 +33,11 @@
       </add>
     </operation>
   </file>  
-</modification>
+</modification>``
 
 ## Files
+
+
 ### Replace
 
 ### Before
