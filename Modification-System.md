@@ -54,16 +54,6 @@ install.php
     <name>Modification Default></name>
     <version>1.0</version>
     <author>http://www.opencart.com</author>
-    <file name="system/{engine,library}/{action,loader,config,language}*.php">
-        <operation>
-            <search type="regex"><![CDATA[
-            ~(require|include)(_once)?\(([^)]+)~
-            ]]></search>
-            <add position="replace"><![CDATA[
-            $1$2(modification($3)]]>
-            </add>
-        </operation>
-    </file>
     <file name="catalog/controller/common/home.php">
         <operation>
             <search><![CDATA[
