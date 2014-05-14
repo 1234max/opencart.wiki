@@ -27,7 +27,7 @@
 
 ## Files
 
-Description: System uses PHP function glob with the BRACE flag
+The modification system uses PHP function glob with the BRACE flag
 http://hk1.php.net/manual/en/function.glob.php
 
 Example:  
