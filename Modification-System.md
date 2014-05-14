@@ -36,11 +36,15 @@ Example:
 
 Direct access
 
-`<file name="catalog/controller/common/home.php">`
+```
+<file name="catalog/controller/common/home.php">
+```
 
 Using braces
 
-`<file name="system/{engine,library}/{action,loader,config,language}*.php">`
+```
+<file name="system/{engine,library}/{action,loader,config,language}*.php">
+```
 
 ### Replace
 
