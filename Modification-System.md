@@ -87,9 +87,11 @@ This is the file that creates a virtual copy of any files that require changes. 
 </modification>
 ```
 
-### Tags
+#### Tags
 
 modification
+
+
 
 #### file
 
@@ -112,13 +114,13 @@ Using braces
 
 #### Replace
 
-#### Before
+##### Before
 
-#### After
+##### After
 
-#### Offset
+##### Offset
 
-#### Limit
+##### Limit
 
 #### Regex
 If you use regex you can not use attributes position, trim or offset as these are handled by the regular expression code you write. The limit attribute is still available.
