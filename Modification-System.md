@@ -26,8 +26,13 @@ To upload a OCMOD file the file extension must be either .ocmod.zip or .xml. Thi
 File Structure
 
 upload/ files to be uploaded
+
 install.sql
+
 install.xml
+
+install.php
+
 
 
 ## XML
