@@ -118,7 +118,7 @@ Using braces
 <file name="system/{engine,library}/{action,loader,config,language}*.php">
 ```
 
-#### Replace
+##### Replace
 
 ##### Before
 
@@ -128,7 +128,7 @@ Using braces
 
 ##### Limit
 
-#### Regex
+##### Regex
 If you use regex you can not use attributes position, trim or offset as these are handled by the regular expression code you write. The limit attribute is still available.
 
 Example:
