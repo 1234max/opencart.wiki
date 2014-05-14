@@ -26,7 +26,9 @@ https://code.google.com/p/vqmod/
 
 ## OCMOD Files
 
-OCMOD files can be upload via the opencart admin on the Extensions -> Extension Installer page
+OCMOD files can be upload via the opencart admin under:
+
+Extensions / Extension Installer
 
 To upload a OCMOD file the file extension must be either .ocmod.zip or .xml. This is to avoid none OCMOD files from being uploaded to a store users admin. 
 
