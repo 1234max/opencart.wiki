@@ -15,7 +15,9 @@ VQMOD project home page can be found here:
 https://code.google.com/p/vqmod/
 
 Feature      VQMOD OCMOD
-Replace      Yes   Yes 
+
+Replace      Yes   Yes
+
 ignoreif     Yes   No
 
 
