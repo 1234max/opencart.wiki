@@ -153,8 +153,7 @@ Example:
 
 The text to be replaced with
 
-Attributes:
-Position="Replace|Before|After"
+Position (Replace | Before | After)
 
 
 
