@@ -1,5 +1,7 @@
 ## Getting Started
 
+#### Example VQMOD file
+
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <modification>
