@@ -51,9 +51,10 @@ install.php
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <modification>
-    <name>Modification Default></name>
+    <name>Modification Default</name>
     <version>1.0</version>
-    <author>http://www.opencart.com</author>
+    <author>OpenCart Ltd</author>
+    <link>http://www.opencart.com</link>
     <file name="catalog/controller/common/home.php">
         <operation>
             <search><![CDATA[
