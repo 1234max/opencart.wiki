@@ -114,8 +114,18 @@ This is the search text.
 
 Attributes:
  - trim
+Weather to trim the search string.
+
+options true|false
+
  - offset
+If the search 
+
+the number of 
+
  - limit
+
+
 
 #### Add
 
@@ -123,12 +133,7 @@ The text to be replaced with
 
 Attributes:
  - Position
-
- - Replace
-
- - Before
-
- - After
+options Replace| Before | After
 
 
 
