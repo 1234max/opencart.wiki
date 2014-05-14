@@ -22,15 +22,14 @@
     </file>
     <file name="catalog/controller/common/home.php">
         <operation>
-      <search>
-        <![CDATA[$data['column_left'] = $this->load->controller('common/column_left');]]>
-      </search>
-      <add position="replace"><![CDATA[
-      test123
-      ]]>
-      </add>
-    </operation>
-  </file>  
+            <search><![CDATA[
+            $data['column_left'] = $this->load->controller('common/column_left');
+            ]]></search>
+            <add position="replace"><![CDATA[
+            test123
+            ]]></add>
+        </operation>
+    </file>  
 </modification>
 ```
 
