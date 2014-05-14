@@ -121,6 +121,37 @@ If you use regex you can not use attributes position, trim or offset as these ar
 Example:
 
 ```
+<?xml version="1.0" encoding="utf-8"?>
+<modification>
+  <name>Modification Default</name>
+  <version>1.0</version>
+  <author>OpenCart Ltd</author>
+  <link>http://www.opencart.com</link>
+  <file name="system/{engine,library}/{action,loader,config,language}*.php">
+	<operation>
+      <search type="regex">
+        <![CDATA[~(require|include)(_once)?\(([^)]+)~]]>
+      </search>
+      <add position="replace">
+        <![CDATA[$1$2(modification($3)]]>
+      </add>
+    </operation>
+  </file>
+  <file name="catalog/controller/common/home.php">
+	<operation>
+      <search>
+        <![CDATA[$data['column_left'] = $this->load->controller('common/column_left');]]>
+      </search>
+      <add position="replace">
+        <![CDATA[test123]]>
+      </add>
+    </operation>
+  </file>  
+</modification>
+```
+
+
+```
 Regex does not require offset to match items
 	
 So if, for example, you want to change the 3rd 'foo' to 'bar' on the following line:
