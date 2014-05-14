@@ -148,7 +148,7 @@ Example:
     <link>http://www.opencart.com</link>
     <file name="system/{engine,library}/{action,loader,config,language}*.php">
         <operation>
-            <search type="regex"><![CDATA[
+            <search regex="true"><![CDATA[
             ~(require|include)(_once)?\(([^)]+)~
             ]]></search>
             <add><![CDATA[
