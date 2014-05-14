@@ -10,16 +10,19 @@ OCMOD is based upon Qphoria's VQMOD system.
 
 OCMOD was created as a simplified cut down version of VQMOD.
 
+Syntax Differences    
+
+Has 
+Replace, Before, After
+
+Missing
+ignoreif, log
+
+
+
+
 VQMOD project home page can be found here:
-
 https://code.google.com/p/vqmod/
-
-Feature      VQMOD OCMOD
-
-Replace      Yes   Yes
-
-ignoreif     Yes   No
-
 
 ## OCMOD Files
 
