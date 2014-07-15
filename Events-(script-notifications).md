@@ -17,7 +17,7 @@ $this->load->model('tool/event');
 $this->model_event_event->setHandler('admin_add_product', array(
     'type' => 'module', 
     'code' => 'demo', 
-    'method' => 'pointsOnRegister')
+    'method' => 'sendAdminAlert')
 );
 ```
 
@@ -31,12 +31,12 @@ When your module is uninstalled you will need to ensure that you remove all of t
 $this->model_event_event->removeHandler('admin_add_product', array(
     'type' => 'module', 
     'code' => 'demo', 
-    'method' => 'pointsOnRegister')
+    'method' => 'sendAdminAlert')
 );
 ```
 
 #### Using Events
-Once your Event is registered you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `pointsOnRegister()`
+Once your Event is registered you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `sendAdminAlert()`
 
 
 #### Current Events
