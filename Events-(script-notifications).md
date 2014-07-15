@@ -14,7 +14,7 @@ $this->load->model('tool/event');
 
 *Register your Event:*
 ```
-$this->model_event_event->setHandler('admin_add_product', array(
+$this->model_tool_event->setHandler('admin_add_product', array(
     'type' => 'module', 
     'code' => 'demo', 
     'method' => 'sendAdminAlert')
