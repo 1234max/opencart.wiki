@@ -28,7 +28,7 @@ When your module is uninstalled you will need to ensure that you remove all of t
 
 *Remove your Event:*
 ```
-$this->model_event_event->removeHandler('admin_add_product', array(
+$this->model_tool_event->removeHandler('admin_add_product', array(
     'type' => 'module', 
     'code' => 'demo', 
     'method' => 'sendAdminAlert')
