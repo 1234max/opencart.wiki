@@ -44,7 +44,7 @@ Once your Event is registered you need to ensure that the controller method exis
 | ----------------------|:------------------------:|
 | admin_add_product          | product_id               |
 | admin_edit_product         | -                        |
-| admin_delete_product       | -                        |
+| admin_delete_product       | product_id               |
 | admin_add_category         | category_id              |
 | admin_edit_category        | -                        |
 | admin_delete_category      | -                        |
