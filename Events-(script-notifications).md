@@ -63,3 +63,21 @@ Once your Event is registered you need to ensure that the controller method exis
 | admin_add_manufacturer     | manufacturer_id          |
 | admin_edit_manufacturer    | -                        |
 | admin_delete_manufacturer  | -                        |
+| customer_add               | customer_id              |
+| customer_edit              |                          |
+| customer_edit_password     |                          |
+| customer_edit_newsletter   |                          |
+| customer_add_address       |                          |
+| customer_delete_address    |                          |
+| return_add                 | return_id                |
+| review_add                 | review_id                |
+| affiliate_add              | affiliate_id             |
+| affiliate_add_transaction  | affiliate_transaction_id |
+| affiliate_edit             |                          |
+| affiliate_edit_payment     |                          |
+| affiliate_edit_password    |                          |
+| order_add                  | order_id                 |
+| order_edit                 |                          |
+| order_delete               |                          |
+| order_confirm              |                          |
+| order_update               |                          |
