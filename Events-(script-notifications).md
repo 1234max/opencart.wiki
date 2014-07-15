@@ -40,8 +40,26 @@ Once your Event is registered you need to ensure that the controller method exis
 
 
 #### Current Events
-| Event name           | Params (array)           |
-| -------------------- |:------------------------:|
-| admin_add_product    | product_id               |
-| admin_edit_product   | -                        |
-| admin_delete_product | -                        |
+| Event name            | Params (array)           |
+| ----------------------|:------------------------:|
+| admin_add_product          | product_id               |
+| admin_edit_product         | -                        |
+| admin_delete_product       | -                        |
+| admin_add_category         | category_id              |
+| admin_edit_category        | -                        |
+| admin_delete_category      | -                        |
+| admin_add_review           | review_id                |
+| admin_edit_review          | -                        |
+| admin_delete_review        | -                        |
+| admin_add_download         | download_id              |
+| admin_edit_download        | -                        |
+| admin_delete_download      | -                        |
+| admin_add_option           | option_id                |
+| admin_edit_option          | -                        |
+| admin_delete_option        | -                        |
+| admin_add_profile          | profile_id               |
+| admin_edit_profile         | -                        |
+| admin_delete_profile       | -                        |
+| admin_add_manufacturer     | manufacturer_id          |
+| admin_edit_manufacturer    | -                        |
+| admin_delete_manufacturer  | -                        |
