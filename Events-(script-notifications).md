@@ -1,0 +1,47 @@
+In 2.0+ we have added Events, these are controller method notifications/hooks that are called when an action takes place.
+
+> Why use Events? We have vQmod/OCmod that can do this for us...
+
+Code level changes can easily conflict, if 2 or more modules want to change some code you will run into conflicts very easily. Using Events you reduce this risk as each portion of code is isolated that does not modify any core code.
+
+#### Registering your Events
+When your module is installed you will want to register all events that your script needs.
+
+*Load the model:*
+```
+$this->load->model('tool/event');
+```
+
+*Register your Event:*
+```
+$this->model_event_event->setHandler('admin_add_product', array(
+    'type' => 'module', 
+    'code' => 'demo', 
+    'method' => 'pointsOnRegister')
+);
+```
+
+You can also pass in an optional 3rd parameter for the store id. This will then only trigger the Event for a specific store. This is not true for admin Events, these will always be triggered (admin events always start with an admin_ name)
+
+#### Removing your Event
+When your module is uninstalled you will need to ensure that you remove all of the Events that you registered.
+
+*Remove your Event:*
+```
+$this->model_event_event->removeHandler('admin_add_product', array(
+    'type' => 'module', 
+    'code' => 'demo', 
+    'method' => 'pointsOnRegister')
+);
+```
+
+#### Using Events
+Once your Event is registered you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `pointsOnRegister()`
+
+
+#### Current Events
+| Event name           | Params (array)           |
+| -------------------- |:------------------------:|
+| admin_add_product    | product_id               |
+| admin_edit_product   | -                        |
+| admin_delete_product | -                        |
