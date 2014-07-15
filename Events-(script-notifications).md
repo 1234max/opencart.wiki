@@ -1,4 +1,4 @@
-> This feature is currently under development, please do not use code examples as a reference just yet!
+**This feature is currently under development, please do not use code examples as a reference just yet!**
 
 In 2.0+ we have added Events, these are controller method notifications/hooks that are called when an action takes place.
 
