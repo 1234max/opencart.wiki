@@ -1,6 +1,4 @@
-**This feature is currently under development, please do not use code examples as a reference just yet!**
-
-In 2.0+ we have added Events, these are controller method notifications/hooks that are called when an action takes place.
+In 2.0+ we have added Events, these are method notifications/hooks that are called when an action takes place.
 
 > Why use Events? We have vQmod/OCmod that can do this for us...
 
@@ -38,7 +36,7 @@ $this->model_tool_event->removeHandler('admin_add_product', array(
 ```
 
 #### Using Events
-Once your Event is registered you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `sendAdminAlert()`
+Once your Event is registered you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/event/module/demo.php* and the method inside the demo controller class would be `sendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/event/module/demo.php*
 
 
 #### Current Events
