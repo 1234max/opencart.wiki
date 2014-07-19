@@ -48,6 +48,18 @@ Once your Event is registered you need to ensure that the controller method exis
 | admin_add_category         | category_id              |
 | admin_edit_category        | -                        |
 | admin_delete_category      | -                        |
+| admin_add_attribute        | attribute_id             |
+| admin_edit_attribute       | -                        |
+| admin_delete_attribute     | -                        |
+| admin_add_attribute_group        | attribute_group_id       |
+| admin_edit_attribute_group       | -                        |
+| admin_delete_attribute_group     | -                        |
+| admin_add_filter           | filter_id                |
+| admin_edit_filter          | -                        |
+| admin_delete_filter        | -                        |
+| admin_add_information      | information_id                |
+| admin_edit_information     | -                        |
+| admin_delete_information   | -                        |
 | admin_add_review           | review_id                |
 | admin_edit_review          | -                        |
 | admin_delete_review        | -                        |
@@ -63,6 +75,13 @@ Once your Event is registered you need to ensure that the controller method exis
 | admin_add_manufacturer     | manufacturer_id          |
 | admin_edit_manufacturer    | -                        |
 | admin_delete_manufacturer  | -                        |
+| admin_add_banner           | banner_id                |
+| admin_edit_banner          | -                        |
+| admin_delete_banner        | -                        |
+| admin_add_layout           | layout_id                |
+| admin_edit_layout          | -                        |
+| admin_delete_layout        | -                        |
+| admin_backup               | -                        |
 | customer_logout            |                          |
 | customer_login             |                          |
 | customer_add               | customer_id              |
