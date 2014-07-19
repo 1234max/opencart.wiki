@@ -51,13 +51,13 @@ Once your Event is registered you need to ensure that the controller method exis
 | admin_add_attribute        | attribute_id             |
 | admin_edit_attribute       | -                        |
 | admin_delete_attribute     | -                        |
-| admin_add_attribute_group        | attribute_group_id       |
-| admin_edit_attribute_group       | -                        |
-| admin_delete_attribute_group     | -                        |
+| admin_add_attribute_group  | attribute_group_id       |
+| admin_edit_attribute_group | -                        |
+| admin_delete_attribute_group | -                      |
 | admin_add_filter           | filter_id                |
 | admin_edit_filter          | -                        |
 | admin_delete_filter        | -                        |
-| admin_add_information      | information_id                |
+| admin_add_information      | information_id           |
 | admin_edit_information     | -                        |
 | admin_delete_information   | -                        |
 | admin_add_review           | review_id                |
@@ -81,6 +81,23 @@ Once your Event is registered you need to ensure that the controller method exis
 | admin_add_layout           | layout_id                |
 | admin_edit_layout          | -                        |
 | admin_delete_layout        | -                        |
+| admin_add_affiliate        | affiliate_id             |
+| admin_edit_affiliate       | -                        |
+| admin_delete_affiliate     | -                        |
+| admin_approve_affiliate    | -                        |
+| admin_add_affiliate_transaction | affiliate_transaction_id                 |
+| admin_delete_affiliate_transaction |                  |
+| admin_add_store            | store_id                 |
+| admin_edit_store           | -                        |
+| admin_delete_store         | -                        |
+| admin_add_coupon           | coupon_id                |
+| admin_edit_coupon          | -                        |
+| admin_delete_coupon        | -                        |
+| admin_add_marketing        | marketing_id             |
+| admin_edit_marketing       | -                        |
+| admin_delete_marketing     | -                        |
+| admin_edit_store           | -                        |
+| admin_delete_store         | -                        |
 | admin_backup               | -                        |
 | customer_logout            |                          |
 | customer_login             |                          |
