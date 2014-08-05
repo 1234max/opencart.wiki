@@ -1,0 +1,34 @@
+### **Installation**
+
+1. To install, log in to your OpenCart admin area and navigate to Extensions > Modules > Log In with PayPal. Click install (Plus icon).
+
+### **Setup**
+
+_PayPal_
+
+1. Go to developer.paypal.com and log in using your PayPal account.
+2. Click Create App. Fill in the App name, choose a Sandbox developer account to link to and click Create App. 
+3. Scroll down to App Capabilities and click Advanced Options for Log In with PayPal.
+4. The following scopes have to be set for the module to work:
+
+Personal Information
+* Full name
+
+Address information
+* Email address
+* Street address
+* City
+* State
+* Country
+* Zip code
+* Phone
+
+If you want to use Seamless Checkout, tick the Use Seamless Checkout box.
+
+_OpenCart_
+
+1. Navigate to Extensions > Modules > Log In with PayPal and click edit (Pencil icon)
+2. Fill in the Client ID and Secret from the PayPal app you just created.
+3. Fill out the rest of the form.
+4. Copy the Return URL and paste this in to PayPal under app redirect URLs
+5. Use the table at the bottom to choose where the button will appear.
