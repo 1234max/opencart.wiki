@@ -47,57 +47,55 @@ Once your Event is registered you need to ensure that the controller method exis
 | admin_delete_product       | product_id               |
 | admin_add_category         | category_id              |
 | admin_edit_category        | -                        |
-| admin_delete_category      | -                        |
+| admin_delete_category      | category_id              |
 | admin_add_attribute        | attribute_id             |
 | admin_edit_attribute       | -                        |
-| admin_delete_attribute     | -                        |
+| admin_delete_attribute     | attribute_id             |
 | admin_add_attribute_group  | attribute_group_id       |
 | admin_edit_attribute_group | -                        |
-| admin_delete_attribute_group | -                      |
+| admin_delete_attribute_group | attribute_group_id     |
 | admin_add_filter           | filter_id                |
 | admin_edit_filter          | -                        |
-| admin_delete_filter        | -                        |
+| admin_delete_filter        | filter_id                |
 | admin_add_information      | information_id           |
 | admin_edit_information     | -                        |
-| admin_delete_information   | -                        |
+| admin_delete_information   | information_id           |
 | admin_add_review           | review_id                |
 | admin_edit_review          | -                        |
-| admin_delete_review        | -                        |
+| admin_delete_review        | review_id                |
 | admin_add_download         | download_id              |
 | admin_edit_download        | -                        |
-| admin_delete_download      | -                        |
+| admin_delete_download      | download_id              |
 | admin_add_option           | option_id                |
 | admin_edit_option          | -                        |
-| admin_delete_option        | -                        |
+| admin_delete_option        | option_id                |
 | admin_add_profile          | profile_id               |
 | admin_edit_profile         | -                        |
-| admin_delete_profile       | -                        |
+| admin_delete_profile       | profile_id               |
 | admin_add_manufacturer     | manufacturer_id          |
 | admin_edit_manufacturer    | -                        |
-| admin_delete_manufacturer  | -                        |
+| admin_delete_manufacturer  | manufacturer_id          |
 | admin_add_banner           | banner_id                |
 | admin_edit_banner          | -                        |
-| admin_delete_banner        | -                        |
+| admin_delete_banner        | banner_id                |
 | admin_add_layout           | layout_id                |
 | admin_edit_layout          | -                        |
-| admin_delete_layout        | -                        |
+| admin_delete_layout        | layout_id                |
 | admin_add_affiliate        | affiliate_id             |
 | admin_edit_affiliate       | -                        |
-| admin_delete_affiliate     | -                        |
+| admin_delete_affiliate     | affiliate_id             |
 | admin_approve_affiliate    | -                        |
 | admin_add_affiliate_transaction | affiliate_transaction_id                 |
-| admin_delete_affiliate_transaction |                  |
+| admin_delete_affiliate_transaction | affiliate_transaction_id              |
 | admin_add_store            | store_id                 |
 | admin_edit_store           | -                        |
-| admin_delete_store         | -                        |
+| admin_delete_store         | store_id                 |
 | admin_add_coupon           | coupon_id                |
 | admin_edit_coupon          | -                        |
-| admin_delete_coupon        | -                        |
+| admin_delete_coupon        | coupon_id                |
 | admin_add_marketing        | marketing_id             |
 | admin_edit_marketing       | -                        |
-| admin_delete_marketing     | -                        |
-| admin_edit_store           | -                        |
-| admin_delete_store         | -                        |
+| admin_delete_marketing     | marketing_id             |
 | admin_backup               | -                        |
 | customer_logout            |                          |
 | customer_login             |                          |
@@ -105,7 +103,7 @@ Once your Event is registered you need to ensure that the controller method exis
 | customer_edit              |                          |
 | customer_edit_password     |                          |
 | customer_edit_newsletter   |                          |
-| customer_add_address       |                          |
+| customer_add_address       | address_id               |
 | customer_delete_address    |                          |
 | return_add                 | return_id                |
 | review_add                 | review_id                |
@@ -119,3 +117,4 @@ Once your Event is registered you need to ensure that the controller method exis
 | order_delete               |                          |
 | order_confirm              |                          |
 | order_update               |                          |
+| order_history_add          |                          |
