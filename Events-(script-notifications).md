@@ -113,8 +113,8 @@ Once your Event is registered you need to ensure that the controller method exis
 | affiliate_edit_payment     |                          |
 | affiliate_edit_password    |                          |
 | add_order                  | order_id                 |
-| order_edit                 |                          |
-| order_delete               |                          |
-| order_confirm              |                          |
+| edit_order                 |                          |
+| delete_order               |                          |
+| confirm_order              |                          |
 | order_update               |                          |
 | order_history_add          |                          |
