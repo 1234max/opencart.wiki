@@ -19,6 +19,8 @@ All PHP files with the exception of view/template files have the extension .php
 
 All view/template files have the extension .tpl
 
+Line feeds are handled automatically by Git, the repo is managed using LF. When cloning all line feeds will be converted automatically to your native environment (CRLF for Windows, LF for Mac/Linux).
+
 ***
 <a name="php-tags"/>
 ### PHP Tags
