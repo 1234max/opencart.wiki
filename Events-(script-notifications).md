@@ -1,3 +1,6 @@
+**THIS INFORMATION IS CURRENTLY OUT OF DATE DUE TO RECENT CHANGES - IT WILL BE UPDATED SHORTLY**
+
+
 In 2.0+ we have added Events, these are method notifications/hooks that are called when an action takes place.
 
 > Why use Events? We have vQmod/OCmod that can do this for us...
