@@ -94,6 +94,12 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.admin.edit.banner              | (int)banner_id           |
 | pre.admin.delete.banner             | (int)banner_id           |
 | post.admin.delete.banner            | (int)banner_id           |
+| pre.admin.add.layout                |                          |
+| post.admin.add.layout               | (int)layout_id           |
+| pre.admin.edit.layout               |                          |
+| post.admin.edit.layout              | (int)layout_id           |
+| pre.admin.delete.layout             | (int)layout_id           |
+| post.admin.delete.layout            | (int)layout_id           |
 
 #### Current Events
 | Event name            | Params (array)           |
@@ -113,12 +119,6 @@ Once your Event is registered you need to ensure that the controller method exis
 | admin_add_manufacturer     | manufacturer_id          |
 | admin_edit_manufacturer    | -                        |
 | admin_delete_manufacturer  | manufacturer_id          |
-| admin_add_banner           | banner_id                |
-| admin_edit_banner          | -                        |
-| admin_delete_banner        | banner_id                |
-| admin_add_layout           | layout_id                |
-| admin_edit_layout          | -                        |
-| admin_delete_layout        | layout_id                |
 | admin_add_affiliate        | affiliate_id             |
 | admin_edit_affiliate       | -                        |
 | admin_delete_affiliate     | affiliate_id             |
