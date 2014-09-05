@@ -41,9 +41,16 @@ $this->model_tool_event->removeHandler('admin_add_product', array(
 #### Using Events
 Once your Event is registered you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/event/module/demo.php* and the method inside the demo controller class would be `sendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/event/module/demo.php*
 
-#### Product Attributes & groups
+
+#### Products, Attributes, Categories, Options, Downloads
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
+| pre.admin.add.product               |                          |
+| post.admin.add.product              | (int)product_id          |
+| pre.admin.edit.product              |                          |
+| post.admin.edit.product             | (int)product_id          |
+| pre.admin.delete.product            | (int)product_id          |
+| post.admin.delete.product           | (int)product_id          |
 | pre.admin.add.attribute             | -                        |
 | post.admin.add.attribute            | (int)attribute_id        |
 | pre.admin.edit.attribute            | -                        |
@@ -56,16 +63,6 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.admin.edit.attribute.group     | (int)attribute_group_id  |
 | pre.admin.delete.attribute.group    | (int)attribute_group_id  |
 | post.admin.delete.attribute.group   | (int)attribute_group_id  |
-
-#### Products, Categories, Options, Downloads
-| Event name                          | Params                   |
-| ------------------------------------|:------------------------:|
-| pre.admin.add.product               |                          |
-| post.admin.add.product              | (int)product_id          |
-| pre.admin.edit.product              |                          |
-| post.admin.edit.product             | (int)product_id          |
-| pre.admin.delete.product            | (int)product_id          |
-| post.admin.delete.product           | (int)product_id          |
 | pre.admin.add.category              |                          |
 | post.admin.add.category             | (int)category_id         |
 | pre.admin.edit.category             |                          |
@@ -106,48 +103,82 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.admin.edit.layout                  | (int)layout_id           |
 | pre.admin.delete.layout                 | (int)layout_id           |
 | post.admin.delete.layout                | (int)layout_id           |
+
+#### Filters
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
 | pre.admin.add.filter                    |                          |
 | post.admin.add.filter                   | (int)filter_id           |
 | pre.admin.edit.filter                   |                          |
 | post.admin.edit.filter                  | (int)filter_id           |
 | pre.admin.delete.filter                 | (int)filter_id           |
 | post.admin.delete.filter                | (int)filter_id           |
+
+#### Manufacturers
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
 | pre.admin.add.manufacturer              |                          |
 | post.admin.add.manufacturer             | (int)manufacturer_id     |
 | pre.admin.edit.manufacturer             |                          |
 | post.admin.edit.manufacturer            | (int)manufacturer_id     |
 | pre.admin.delete.manufacturer           | (int)manufacturer_id     |
 | post.admin.delete.manufacturer          | (int)manufacturer_id     |
+
+#### Recurring profiles
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
 | pre.admin.add.recurring                 |                          |
 | post.admin.add.recurring                | (int)recurring_id        |
 | pre.admin.edit.recurring                |                          |
 | post.admin.edit.recurring               | (int)recurring_id        |
 | pre.admin.delete.recurring              | (int)recurring_id        |
 | post.admin.delete.recurring             | (int)recurring_id        |
+
+#### Reviews
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
 | pre.admin.add.review                    |                          |
 | post.admin.add.review                   | (int)review_id           |
 | pre.admin.edit.review                   |                          |
 | post.admin.edit.review                  | (int)review_id           |
 | pre.admin.delete.review                 | (int)review_id           |
 | post.admin.delete.review                | (int)review_id           |
+
+#### Marketing
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
 | pre.admin.add.marketing                 |                          |
 | post.admin.add.marketing                | (int)marketing_id        |
 | pre.admin.edit.marketing                |                          |
 | post.admin.edit.marketing               | (int)marketing_id        |
 | pre.admin.delete.marketing              | (int)marketing_id        |
 | post.admin.delete.marketing             | (int)marketing_id        |
+
+#### Coupons
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
 | pre.admin.add.coupon                    |                          |
 | post.admin.add.coupon                   | (int)coupon_id           |
 | pre.admin.edit.coupon                   |                          |
 | post.admin.edit.coupon                  | (int)coupon_id           |
 | pre.admin.delete.coupon                 | (int)coupon_id           |
 | post.admin.delete.coupon                | (int)coupon_id           |
+
+#### Stores and backups
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
 | pre.admin.add.store                     |                          |
 | post.admin.add.store                    | (int)store_id            |
 | pre.admin.edit.store                    |                          |
 | post.admin.edit.store                   | (int)store_id            |
 | pre.admin.delete.store                  | (int)store_id            |
 | post.admin.delete.store                 | (int)store_id            |
+| pre.admin.backup                        | (array)tables            |
+| post.admin.backup                       |                          |
+
+#### Affiliates
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
 | pre.admin.add.affiliate                 |                          |
 | post.admin.add.affiliate                | (int)affiliate_id        |
 | pre.admin.edit.affiliate                |                          |
@@ -160,11 +191,9 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.admin.add.affiliate.transaction    | (int)affiliate_transaction_id |
 | pre.admin.delete.affiliate.transaction  | (int)order_id            |
 | post.admin.delete.affiliate.transaction | (int)order_id            |
-| pre.admin.backup                        | (array)tables            |
-| post.admin.backup                       |                          |
 
-#### Current Events
-| Event name                     | Params (array)           |
+#### Customer Events
+| Event name                     | Params                   |
 | -------------------------------|:------------------------:|
 | pre.customer.logout            |                          |
 | post.customer.logout           |                          |
@@ -186,6 +215,12 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.customer.delete.address   | (int)address_id          |
 | pre.return.add                 |                          |
 | post.return.add                | (int)return_id           |
+| pre.review.add                 |                          |
+| post.review.add                | (int)review_id           |
+
+#### Customer Affiliate Events
+| Event name                     | Params                   |
+| -------------------------------|:------------------------:|
 | pre.affiliate.add              |                          |
 | post.affiliate.add             | (int)affiliate_id        |
 | pre.affiliate.edit             |                          |
@@ -196,8 +231,10 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.affiliate.edit.password   | (int)affiliate_id        |
 | pre.affiliate.add.transaction  |                          |
 | post.affiliate.add.transaction | (int)affiliate_transaction_id |
-| pre.review.add                 |                          |
-| post.review.add                | (int)review_id           |
+
+#### Order Events
+| Event name                     | Params                   |
+| -------------------------------|:------------------------:|
 | pre.order.add                  |                          |
 | post.order.add                 | (int)order_id            |
 | pre.order.edit                 |                          |
