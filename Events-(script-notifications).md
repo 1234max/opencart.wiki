@@ -186,14 +186,23 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.customer.delete.address   | (int)address_id          |
 | pre.return.add                 |                          |
 | post.return.add                | (int)return_id           |
-| affiliate_add              | affiliate_id             |
-| affiliate_add_transaction  | affiliate_transaction_id |
-| affiliate_edit             |                          |
-| affiliate_edit_payment     |                          |
-| affiliate_edit_password    |                          |
-| add_order                  | order_id                 |
-| edit_order                 |                          |
-| delete_order               |                          |
-| confirm_order              |                          |
-| order_update               |                          |
-| order_history_add          |                          |
+| pre.affiliate.add              |                          |
+| post.affiliate.add             | (int)affiliate_id        |
+| pre.affiliate.edit             |                          |
+| post.affiliate.edit            | (int)affiliate_id        |
+| pre.affiliate.edit.payment     |                          |
+| post.affiliate.edit.payment    | (int)affiliate_id        |
+| pre.affiliate.edit.password    | (int)affiliate_id        |
+| post.affiliate.edit.password   | (int)affiliate_id        |
+| pre.affiliate.add.transaction  |                          |
+| post.affiliate.add.transaction | (int)affiliate_transaction_id |
+| pre.review.add                 |                          |
+| post.review.add                | (int)review_id           |
+| pre.order.add                  |                          |
+| post.order.add                 | (int)order_id            |
+| pre.order.edit                 |                          |
+| post.order.edit                | (int)order_id            |
+| pre.order.delete               | (int)order_id            |
+| post.order.delete              | (int)order_id            |
+| pre.order.history.add          | (int)order_id            |
+| post.order.history.add         | (int)order_id            |
