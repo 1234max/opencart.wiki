@@ -79,15 +79,22 @@ Once your Event is registered you need to ensure that the controller method exis
 | pre.admin.delete.option             | (int)option_id           |
 | post.admin.delete.option            | (int)option_id           |
 
+#### Information, Banners and Layouts
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
+| pre.admin.add.information           |                          |
+| post.admin.add.information          | (int)information_id      |
+| pre.admin.edit.information          |                          |
+| post.admin.edit.information         | (int)information_id      |
+| pre.admin.delete.information        | (int)information_id      |
+| post.admin.delete.information       | (int)information_id      |
+
 #### Current Events
 | Event name            | Params (array)           |
 | ----------------------|:------------------------:|
 | admin_add_filter           | filter_id                |
 | admin_edit_filter          | -                        |
 | admin_delete_filter        | filter_id                |
-| admin_add_information      | information_id           |
-| admin_edit_information     | -                        |
-| admin_delete_information   | information_id           |
 | admin_add_review           | review_id                |
 | admin_edit_review          | -                        |
 | admin_delete_review        | review_id                |
