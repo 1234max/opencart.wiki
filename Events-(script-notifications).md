@@ -42,7 +42,7 @@ $this->model_tool_event->removeHandler('admin_add_product', array(
 Once your Event is registered you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/event/module/demo.php* and the method inside the demo controller class would be `sendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/event/module/demo.php*
 
 #### Product Attributes & groups
-| Event name                          | Params (array)           |
+| Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
 | pre.admin.add.attribute             | -                        |
 | post.admin.add.attribute            | (int)attribute_id        |
@@ -57,19 +57,25 @@ Once your Event is registered you need to ensure that the controller method exis
 | pre.admin.delete.attribute.group    | (int)attribute_group_id  |
 | post.admin.delete.attribute.group   | (int)attribute_group_id  |
 
-
-
-
+#### Products and Categories
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
+| pre.admin.add.product               |                          |
+| post.admin.add.product              | (int)product_id          |
+| pre.admin.edit.product              |                          |
+| post.admin.edit.product             | (int)product_id          |
+| pre.admin.delete.product            | (int)product_id          |
+| post.admin.delete.product           | (int)product_id          |
+| pre.admin.add.category              |                          |
+| post.admin.add.category             | (int)category_id         |
+| pre.admin.edit.category             |                          |
+| post.admin.edit.category            | (int)category_id         |
+| pre.admin.delete.category           | (int)category_id         |
+| post.admin.delete.category          | (int)category_id         |
 
 #### Current Events
 | Event name            | Params (array)           |
 | ----------------------|:------------------------:|
-| admin_add_product          | product_id               |
-| admin_edit_product         | -                        |
-| admin_delete_product       | product_id               |
-| admin_add_category         | category_id              |
-| admin_edit_category        | -                        |
-| admin_delete_category      | category_id              |
 | admin_add_filter           | filter_id                |
 | admin_edit_filter          | -                        |
 | admin_delete_filter        | filter_id                |
