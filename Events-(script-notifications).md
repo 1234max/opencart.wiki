@@ -88,75 +88,84 @@ Once your Event is registered you need to ensure that the controller method exis
 #### Information, Banners and Layouts
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.information           |                          |
-| post.admin.add.information          | (int)information_id      |
-| pre.admin.edit.information          |                          |
-| post.admin.edit.information         | (int)information_id      |
-| pre.admin.delete.information        | (int)information_id      |
-| post.admin.delete.information       | (int)information_id      |
-| pre.admin.add.banner                |                          |
-| post.admin.add.banner               | (int)banner_id           |
-| pre.admin.edit.banner               |                          |
-| post.admin.edit.banner              | (int)banner_id           |
-| pre.admin.delete.banner             | (int)banner_id           |
-| post.admin.delete.banner            | (int)banner_id           |
-| pre.admin.add.layout                |                          |
-| post.admin.add.layout               | (int)layout_id           |
-| pre.admin.edit.layout               |                          |
-| post.admin.edit.layout              | (int)layout_id           |
-| pre.admin.delete.layout             | (int)layout_id           |
-| post.admin.delete.layout            | (int)layout_id           |
-| pre.admin.add.filter                |                          |
-| post.admin.add.filter               | (int)filter_id           |
-| pre.admin.edit.filter               |                          |
-| post.admin.edit.filter              | (int)filter_id           |
-| pre.admin.delete.filter             | (int)filter_id           |
-| post.admin.delete.filter            | (int)filter_id           |
-| pre.admin.add.manufacturer          |                          |
-| post.admin.add.manufacturer         | (int)manufacturer_id     |
-| pre.admin.edit.manufacturer         |                          |
-| post.admin.edit.manufacturer        | (int)manufacturer_id     |
-| pre.admin.delete.manufacturer       | (int)manufacturer_id     |
-| post.admin.delete.manufacturer      | (int)manufacturer_id     |
-| pre.admin.add.recurring             |                          |
-| post.admin.add.recurring            | (int)recurring_id        |
-| pre.admin.edit.recurring            |                          |
-| post.admin.edit.recurring           | (int)recurring_id        |
-| pre.admin.delete.recurring          | (int)recurring_id        |
-| post.admin.delete.recurring         | (int)recurring_id        |
-| pre.admin.add.review                |                          |
-| post.admin.add.review               | (int)review_id           |
-| pre.admin.edit.review               |                          |
-| post.admin.edit.review              | (int)review_id           |
-| pre.admin.delete.review             | (int)review_id           |
-| post.admin.delete.review            | (int)review_id           |
-| pre.admin.add.marketing             |                          |
-| post.admin.add.marketing            | (int)marketing_id        |
-| pre.admin.edit.marketing            |                          |
-| post.admin.edit.marketing           | (int)marketing_id        |
-| pre.admin.delete.marketing          | (int)marketing_id        |
-| post.admin.delete.marketing         | (int)marketing_id        |
-| pre.admin.add.coupon                |                          |
-| post.admin.add.coupon               | (int)coupon_id           |
-| pre.admin.edit.coupon               |                          |
-| post.admin.edit.coupon              | (int)coupon_id           |
-| pre.admin.delete.coupon             | (int)coupon_id           |
-| post.admin.delete.coupon            | (int)coupon_id           |
-| pre.admin.backup                    | (array)tables            |
-| post.admin.backup                   |                          |
+| pre.admin.add.information               |                          |
+| post.admin.add.information              | (int)information_id      |
+| pre.admin.edit.information              |                          |
+| post.admin.edit.information             | (int)information_id      |
+| pre.admin.delete.information            | (int)information_id      |
+| post.admin.delete.information           | (int)information_id      |
+| pre.admin.add.banner                    |                          |
+| post.admin.add.banner                   | (int)banner_id           |
+| pre.admin.edit.banner                   |                          |
+| post.admin.edit.banner                  | (int)banner_id           |
+| pre.admin.delete.banner                 | (int)banner_id           |
+| post.admin.delete.banner                | (int)banner_id           |
+| pre.admin.add.layout                    |                          |
+| post.admin.add.layout                   | (int)layout_id           |
+| pre.admin.edit.layout                   |                          |
+| post.admin.edit.layout                  | (int)layout_id           |
+| pre.admin.delete.layout                 | (int)layout_id           |
+| post.admin.delete.layout                | (int)layout_id           |
+| pre.admin.add.filter                    |                          |
+| post.admin.add.filter                   | (int)filter_id           |
+| pre.admin.edit.filter                   |                          |
+| post.admin.edit.filter                  | (int)filter_id           |
+| pre.admin.delete.filter                 | (int)filter_id           |
+| post.admin.delete.filter                | (int)filter_id           |
+| pre.admin.add.manufacturer              |                          |
+| post.admin.add.manufacturer             | (int)manufacturer_id     |
+| pre.admin.edit.manufacturer             |                          |
+| post.admin.edit.manufacturer            | (int)manufacturer_id     |
+| pre.admin.delete.manufacturer           | (int)manufacturer_id     |
+| post.admin.delete.manufacturer          | (int)manufacturer_id     |
+| pre.admin.add.recurring                 |                          |
+| post.admin.add.recurring                | (int)recurring_id        |
+| pre.admin.edit.recurring                |                          |
+| post.admin.edit.recurring               | (int)recurring_id        |
+| pre.admin.delete.recurring              | (int)recurring_id        |
+| post.admin.delete.recurring             | (int)recurring_id        |
+| pre.admin.add.review                    |                          |
+| post.admin.add.review                   | (int)review_id           |
+| pre.admin.edit.review                   |                          |
+| post.admin.edit.review                  | (int)review_id           |
+| pre.admin.delete.review                 | (int)review_id           |
+| post.admin.delete.review                | (int)review_id           |
+| pre.admin.add.marketing                 |                          |
+| post.admin.add.marketing                | (int)marketing_id        |
+| pre.admin.edit.marketing                |                          |
+| post.admin.edit.marketing               | (int)marketing_id        |
+| pre.admin.delete.marketing              | (int)marketing_id        |
+| post.admin.delete.marketing             | (int)marketing_id        |
+| pre.admin.add.coupon                    |                          |
+| post.admin.add.coupon                   | (int)coupon_id           |
+| pre.admin.edit.coupon                   |                          |
+| post.admin.edit.coupon                  | (int)coupon_id           |
+| pre.admin.delete.coupon                 | (int)coupon_id           |
+| post.admin.delete.coupon                | (int)coupon_id           |
+| pre.admin.add.store                     |                          |
+| post.admin.add.store                    | (int)store_id            |
+| pre.admin.edit.store                    |                          |
+| post.admin.edit.store                   | (int)store_id            |
+| pre.admin.delete.store                  | (int)store_id            |
+| post.admin.delete.store                 | (int)store_id            |
+| pre.admin.add.affiliate                 |                          |
+| post.admin.add.affiliate                | (int)affiliate_id        |
+| pre.admin.edit.affiliate                |                          |
+| post.admin.edit.affiliate               | (int)affiliate_id        |
+| pre.admin.delete.affiliate              | (int)affiliate_id        |
+| post.admin.delete.affiliate             | (int)affiliate_id        |
+| pre.admin.approve.affiliate             | (int)affiliate_id        |
+| post.admin.approve.affiliate            | (int)affiliate_id        |
+| pre.admin.add.affiliate.transaction     | (int)affiliate_id        |
+| post.admin.add.affiliate.transaction    | (int)affiliate_transaction_id |
+| pre.admin.delete.affiliate.transaction  | (int)order_id            |
+| post.admin.delete.affiliate.transaction | (int)order_id            |
+| pre.admin.backup                        | (array)tables            |
+| post.admin.backup                       |                          |
 
 #### Current Events
 | Event name            | Params (array)           |
 | ----------------------|:------------------------:|
-| admin_add_affiliate        | affiliate_id             |
-| admin_edit_affiliate       | -                        |
-| admin_delete_affiliate     | affiliate_id             |
-| admin_approve_affiliate    | -                        |
-| admin_add_affiliate_transaction | affiliate_transaction_id                 |
-| admin_delete_affiliate_transaction | affiliate_transaction_id              |
-| admin_add_store            | store_id                 |
-| admin_edit_store           | -                        |
-| admin_delete_store         | store_id                 |
 | customer_logout            |                          |
 | customer_login             |                          |
 | customer_add               | customer_id              |
