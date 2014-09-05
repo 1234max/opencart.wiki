@@ -107,21 +107,38 @@ Once your Event is registered you need to ensure that the controller method exis
 | pre.admin.delete.layout             | (int)layout_id           |
 | post.admin.delete.layout            | (int)layout_id           |
 
+
+| pre.admin.add.filter                |                          |
+| post.admin.add.filter               | (int)filter_id           |
+| pre.admin.edit.filter               |                          |
+| post.admin.edit.filter              | (int)filter_id           |
+| pre.admin.delete.filter             | (int)filter_id           |
+| post.admin.delete.filter            | (int)filter_id           |
+
+| pre.admin.add.manufacturer          |                          |
+| post.admin.add.manufacturer         | (int)manufacturer_id     |
+| pre.admin.edit.manufacturer         |                          |
+| post.admin.edit.manufacturer        | (int)manufacturer_id     |
+| pre.admin.delete.manufacturer       | (int)manufacturer_id     |
+| post.admin.delete.manufacturer      | (int)manufacturer_id     |
+
+| pre.admin.add.recurring             |                          |
+| post.admin.add.recurring            | (int)recurring_id        |
+| pre.admin.edit.recurring            |                          |
+| post.admin.edit.recurring           | (int)recurring_id        |
+| pre.admin.delete.recurring          | (int)recurring_id        |
+| post.admin.delete.recurring         | (int)recurring_id        |
+
+| pre.admin.add.review                |                          |
+| post.admin.add.review               | (int)review_id           |
+| pre.admin.edit.review               |                          |
+| post.admin.edit.review              | (int)review_id           |
+| pre.admin.delete.review             | (int)review_id           |
+| post.admin.delete.review            | (int)review_id           |
+
 #### Current Events
 | Event name            | Params (array)           |
 | ----------------------|:------------------------:|
-| admin_add_filter           | filter_id                |
-| admin_edit_filter          | -                        |
-| admin_delete_filter        | filter_id                |
-| admin_add_review           | review_id                |
-| admin_edit_review          | -                        |
-| admin_delete_review        | review_id                |
-| admin_add_profile          | profile_id               |
-| admin_edit_profile         | -                        |
-| admin_delete_profile       | profile_id               |
-| admin_add_manufacturer     | manufacturer_id          |
-| admin_edit_manufacturer    | -                        |
-| admin_delete_manufacturer  | manufacturer_id          |
 | admin_add_affiliate        | affiliate_id             |
 | admin_edit_affiliate       | -                        |
 | admin_delete_affiliate     | affiliate_id             |
