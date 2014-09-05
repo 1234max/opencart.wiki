@@ -88,6 +88,12 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.admin.edit.information         | (int)information_id      |
 | pre.admin.delete.information        | (int)information_id      |
 | post.admin.delete.information       | (int)information_id      |
+| pre.admin.add.banner                |                          |
+| post.admin.add.banner               | (int)banner_id           |
+| pre.admin.edit.banner               |                          |
+| post.admin.edit.banner              | (int)banner_id           |
+| pre.admin.delete.banner             | (int)banner_id           |
+| post.admin.delete.banner            | (int)banner_id           |
 
 #### Current Events
 | Event name            | Params (array)           |
