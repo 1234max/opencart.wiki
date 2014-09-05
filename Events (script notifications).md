@@ -130,18 +130,20 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.admin.edit.review              | (int)review_id           |
 | pre.admin.delete.review             | (int)review_id           |
 | post.admin.delete.review            | (int)review_id           |
-| pre.admin.add.marketing                |                          |
-| post.admin.add.marketing               | (int)marketing_id           |
-| pre.admin.edit.marketing               |                          |
-| post.admin.edit.marketing              | (int)marketing_id           |
-| pre.admin.delete.marketing             | (int)marketing_id           |
-| post.admin.delete.marketing            | (int)marketing_id           |
-| pre.admin.add.coupon                   |                          |
-| post.admin.add.coupon                  | (int)coupon_id           |
-| pre.admin.edit.coupon                  |                          |
-| post.admin.edit.coupon                 | (int)coupon_id           |
-| pre.admin.delete.coupon                | (int)coupon_id           |
-| post.admin.delete.coupon               | (int)coupon_id           |
+| pre.admin.add.marketing             |                          |
+| post.admin.add.marketing            | (int)marketing_id        |
+| pre.admin.edit.marketing            |                          |
+| post.admin.edit.marketing           | (int)marketing_id        |
+| pre.admin.delete.marketing          | (int)marketing_id        |
+| post.admin.delete.marketing         | (int)marketing_id        |
+| pre.admin.add.coupon                |                          |
+| post.admin.add.coupon               | (int)coupon_id           |
+| pre.admin.edit.coupon               |                          |
+| post.admin.edit.coupon              | (int)coupon_id           |
+| pre.admin.delete.coupon             | (int)coupon_id           |
+| post.admin.delete.coupon            | (int)coupon_id           |
+| pre.admin.backup                    | (array)tables            |
+| post.admin.backup                   |                          |
 
 #### Current Events
 | Event name            | Params (array)           |
@@ -155,13 +157,6 @@ Once your Event is registered you need to ensure that the controller method exis
 | admin_add_store            | store_id                 |
 | admin_edit_store           | -                        |
 | admin_delete_store         | store_id                 |
-| admin_add_coupon           | coupon_id                |
-| admin_edit_coupon          | -                        |
-| admin_delete_coupon        | coupon_id                |
-| admin_add_marketing        | marketing_id             |
-| admin_edit_marketing       | -                        |
-| admin_delete_marketing     | marketing_id             |
-| admin_backup               | -                        |
 | customer_logout            |                          |
 | customer_login             |                          |
 | customer_add               | customer_id              |
