@@ -57,7 +57,7 @@ Once your Event is registered you need to ensure that the controller method exis
 | pre.admin.delete.attribute.group    | (int)attribute_group_id  |
 | post.admin.delete.attribute.group   | (int)attribute_group_id  |
 
-#### Products and Categories
+#### Products, Categories and Options
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
 | pre.admin.add.product               |                          |
@@ -72,6 +72,12 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.admin.edit.category            | (int)category_id         |
 | pre.admin.delete.category           | (int)category_id         |
 | post.admin.delete.category          | (int)category_id         |
+| pre.admin.add.option                |                          |
+| post.admin.add.option               | (int)option_id           |
+| pre.admin.edit.option               |                          |
+| post.admin.edit.option              | (int)option_id           |
+| pre.admin.delete.option             | (int)option_id           |
+| post.admin.delete.option            | (int)option_id           |
 
 #### Current Events
 | Event name            | Params (array)           |
@@ -88,9 +94,6 @@ Once your Event is registered you need to ensure that the controller method exis
 | admin_add_download         | download_id              |
 | admin_edit_download        | -                        |
 | admin_delete_download      | download_id              |
-| admin_add_option           | option_id                |
-| admin_edit_option          | -                        |
-| admin_delete_option        | option_id                |
 | admin_add_profile          | profile_id               |
 | admin_edit_profile         | -                        |
 | admin_delete_profile       | profile_id               |
