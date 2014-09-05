@@ -164,18 +164,28 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.admin.backup                       |                          |
 
 #### Current Events
-| Event name            | Params (array)           |
-| ----------------------|:------------------------:|
-| customer_logout            |                          |
-| customer_login             |                          |
-| customer_add               | customer_id              |
-| customer_edit              |                          |
-| customer_edit_password     |                          |
-| customer_edit_newsletter   |                          |
-| customer_add_address       | address_id               |
-| customer_delete_address    |                          |
-| return_add                 | return_id                |
-| review_add                 | review_id                |
+| Event name                     | Params (array)           |
+| -------------------------------|:------------------------:|
+| pre.customer.logout            |                          |
+| post.customer.logout           |                          |
+| pre.customer.login             |                          |
+| post.customer.login            |                          |
+| pre.customer.add               |                          |
+| post.customer.add              | (int)customer_id         |
+| pre.customer.edit              |                          |
+| post.customer.edit             | (int)customer_id         |
+| pre.customer_edit_password     |                          |
+| post.customer.edit.password    |                          |
+| pre.customer.edit_newsletter   |                          |
+| pre.customer.edit_newsletter   |                          |
+| pre.customer.add.address       |                          |
+| post.customer.add.address      | (int)address_id          |
+| pre.customer.edit.address      |                          |
+| post.customer.edit.address     | (int)address_id          |
+| pre.customer.delete.address    | (int)address_id          |
+| post.customer.delete.address   | (int)address_id          |
+| pre.return.add                 |                          |
+| post.return.add                | (int)return_id           |
 | affiliate_add              | affiliate_id             |
 | affiliate_add_transaction  | affiliate_transaction_id |
 | affiliate_edit             |                          |
