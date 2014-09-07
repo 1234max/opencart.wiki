@@ -45,39 +45,39 @@ Once your Event is registered you need to ensure that the controller method exis
 #### Products, Attributes, Categories, Options, Downloads
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.product               |                          |
+| pre.admin.add.product               | (array)data              |
 | post.admin.add.product              | (int)product_id          |
-| pre.admin.edit.product              |                          |
+| pre.admin.edit.product              | (array)data              |
 | post.admin.edit.product             | (int)product_id          |
 | pre.admin.delete.product            | (int)product_id          |
 | post.admin.delete.product           | (int)product_id          |
-| pre.admin.add.attribute             | -                        |
+| pre.admin.add.attribute             | (array)data              |
 | post.admin.add.attribute            | (int)attribute_id        |
-| pre.admin.edit.attribute            | -                        |
+| pre.admin.edit.attribute            | (array)data              |
 | post.admin.edit.attribute           | (int)attribute_id        |
 | pre.admin.delete.attribute          | (int)attribute_id        |
 | post.admin.delete.attribute         | (int)attribute_id        |
-| pre.admin.add.attribute.group       | -                        |
+| pre.admin.add.attribute.group       | (array)data              |
 | post.admin.add.attribute.group      | (int)attribute_group_id  |
-| pre.admin.edit.attribute.group      | -                        |
+| pre.admin.edit.attribute.group      | (array)data              |
 | post.admin.edit.attribute.group     | (int)attribute_group_id  |
 | pre.admin.delete.attribute.group    | (int)attribute_group_id  |
 | post.admin.delete.attribute.group   | (int)attribute_group_id  |
-| pre.admin.add.category              |                          |
+| pre.admin.add.category              | (array)data              |
 | post.admin.add.category             | (int)category_id         |
-| pre.admin.edit.category             |                          |
+| pre.admin.edit.category             | (array)data              |
 | post.admin.edit.category            | (int)category_id         |
 | pre.admin.delete.category           | (int)category_id         |
 | post.admin.delete.category          | (int)category_id         |
-| pre.admin.add.option                |                          |
+| pre.admin.add.option                | (array)data              |
 | post.admin.add.option               | (int)option_id           |
-| pre.admin.edit.option               |                          |
+| pre.admin.edit.option               | (array)data              |
 | post.admin.edit.option              | (int)option_id           |
 | pre.admin.delete.option             | (int)option_id           |
 | post.admin.delete.option            | (int)option_id           |
-| pre.admin.add.download              |                          |
+| pre.admin.add.download              | (array)data              |
 | post.admin.add.download             | (int)download_id         |
-| pre.admin.edit.download             |                          |
+| pre.admin.edit.download             | (array)data              |
 | post.admin.edit.download            | (int)download_id         |
 | pre.admin.delete.download           | (int)download_id         |
 | post.admin.delete.download          | (int)download_id         |
@@ -85,21 +85,21 @@ Once your Event is registered you need to ensure that the controller method exis
 #### Information, Banners and Layouts
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.information               |                          |
+| pre.admin.add.information               | (array)data              |
 | post.admin.add.information              | (int)information_id      |
-| pre.admin.edit.information              |                          |
+| pre.admin.edit.information              | (array)data              |
 | post.admin.edit.information             | (int)information_id      |
 | pre.admin.delete.information            | (int)information_id      |
 | post.admin.delete.information           | (int)information_id      |
-| pre.admin.add.banner                    |                          |
+| pre.admin.add.banner                    | (array)data              |
 | post.admin.add.banner                   | (int)banner_id           |
-| pre.admin.edit.banner                   |                          |
+| pre.admin.edit.banner                   | (array)data              |
 | post.admin.edit.banner                  | (int)banner_id           |
 | pre.admin.delete.banner                 | (int)banner_id           |
 | post.admin.delete.banner                | (int)banner_id           |
-| pre.admin.add.layout                    |                          |
+| pre.admin.add.layout                    | (array)data              |
 | post.admin.add.layout                   | (int)layout_id           |
-| pre.admin.edit.layout                   |                          |
+| pre.admin.edit.layout                   | (array)data              |
 | post.admin.edit.layout                  | (int)layout_id           |
 | pre.admin.delete.layout                 | (int)layout_id           |
 | post.admin.delete.layout                | (int)layout_id           |
@@ -127,9 +127,9 @@ Once your Event is registered you need to ensure that the controller method exis
 #### Recurring profiles
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.recurring                 |                          |
+| pre.admin.add.recurring                 | (array)data              |
 | post.admin.add.recurring                | (int)recurring_id        |
-| pre.admin.edit.recurring                |                          |
+| pre.admin.edit.recurring                | (array)data              |
 | post.admin.edit.recurring               | (int)recurring_id        |
 | pre.admin.delete.recurring              | (int)recurring_id        |
 | post.admin.delete.recurring             | (int)recurring_id        |
@@ -137,9 +137,9 @@ Once your Event is registered you need to ensure that the controller method exis
 #### Reviews
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.review                    |                          |
+| pre.admin.add.review                    | (array)data              |
 | post.admin.add.review                   | (int)review_id           |
-| pre.admin.edit.review                   |                          |
+| pre.admin.edit.review                   | (array)data              |
 | post.admin.edit.review                  | (int)review_id           |
 | pre.admin.delete.review                 | (int)review_id           |
 | post.admin.delete.review                | (int)review_id           |
@@ -157,9 +157,9 @@ Once your Event is registered you need to ensure that the controller method exis
 #### Coupons
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.coupon                    |                          |
+| pre.admin.add.coupon                    | (array)data              |
 | post.admin.add.coupon                   | (int)coupon_id           |
-| pre.admin.edit.coupon                   |                          |
+| pre.admin.edit.coupon                   | (array)data              |
 | post.admin.edit.coupon                  | (int)coupon_id           |
 | pre.admin.delete.coupon                 | (int)coupon_id           |
 | post.admin.delete.coupon                | (int)coupon_id           |
@@ -179,9 +179,9 @@ Once your Event is registered you need to ensure that the controller method exis
 #### Affiliates
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.affiliate                 |                          |
+| pre.admin.add.affiliate                 | (array)data              |
 | post.admin.add.affiliate                | (int)affiliate_id        |
-| pre.admin.edit.affiliate                |                          |
+| pre.admin.edit.affiliate                | (array)data              |
 | post.admin.edit.affiliate               | (int)affiliate_id        |
 | pre.admin.delete.affiliate              | (int)affiliate_id        |
 | post.admin.delete.affiliate             | (int)affiliate_id        |
@@ -199,45 +199,45 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.customer.logout           |                          |
 | pre.customer.login             |                          |
 | post.customer.login            |                          |
-| pre.customer.add               |                          |
+| pre.customer.add               | (array)data              |
 | post.customer.add              | (int)customer_id         |
-| pre.customer.edit              |                          |
+| pre.customer.edit              | (array)data              |
 | post.customer.edit             | (int)customer_id         |
 | pre.customer_edit_password     |                          |
 | post.customer.edit.password    |                          |
 | pre.customer.edit_newsletter   |                          |
 | pre.customer.edit_newsletter   |                          |
-| pre.customer.add.address       |                          |
+| pre.customer.add.address       | (array)data              |
 | post.customer.add.address      | (int)address_id          |
-| pre.customer.edit.address      |                          |
+| pre.customer.edit.address      | (array)data              |
 | post.customer.edit.address     | (int)address_id          |
 | pre.customer.delete.address    | (int)address_id          |
 | post.customer.delete.address   | (int)address_id          |
-| pre.return.add                 |                          |
+| pre.return.add                 | (array)data              |
 | post.return.add                | (int)return_id           |
-| pre.review.add                 |                          |
+| pre.review.add                 | (array)data              |
 | post.review.add                | (int)review_id           |
 
 #### Customer Affiliate Events
 | Event name                     | Params                   |
 | -------------------------------|:------------------------:|
-| pre.affiliate.add              |                          |
+| pre.affiliate.add              | (array)data              |
 | post.affiliate.add             | (int)affiliate_id        |
-| pre.affiliate.edit             |                          |
+| pre.affiliate.edit             | (array)data              |
 | post.affiliate.edit            | (int)affiliate_id        |
-| pre.affiliate.edit.payment     |                          |
+| pre.affiliate.edit.payment     | (array)data              |
 | post.affiliate.edit.payment    | (int)affiliate_id        |
 | pre.affiliate.edit.password    | (int)affiliate_id        |
 | post.affiliate.edit.password   | (int)affiliate_id        |
-| pre.affiliate.add.transaction  |                          |
+| pre.affiliate.add.transaction  | (array)data              |
 | post.affiliate.add.transaction | (int)affiliate_transaction_id |
 
 #### Order Events
 | Event name                     | Params                   |
 | -------------------------------|:------------------------:|
-| pre.order.add                  |                          |
+| pre.order.add                  | (array)data              |
 | post.order.add                 | (int)order_id            |
-| pre.order.edit                 |                          |
+| pre.order.edit                 | (array)data              |
 | post.order.edit                | (int)order_id            |
 | pre.order.delete               | (int)order_id            |
 | post.order.delete              | (int)order_id            |
