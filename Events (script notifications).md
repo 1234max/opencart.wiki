@@ -1,6 +1,3 @@
-**THIS INFORMATION IS CURRENTLY OUT OF DATE DUE TO RECENT CHANGES - IT WILL BE UPDATED SHORTLY**
-
-
 In 2.0+ we have added Events, these are method notifications/hooks that are called when an action takes place.
 
 > Why use Events? We have vQmod/OCmod that can do this for us...
@@ -17,30 +14,27 @@ $this->load->model('tool/event');
 
 *Register your Event:*
 ```
-$this->model_tool_event->setHandler('admin_add_product', array(
+$this->model_tool_event->addEvent('post.admin.add.product', array(
     'type' => 'module', 
     'code' => 'demo', 
     'method' => 'sendAdminAlert')
 );
 ```
-
-You can also pass in an optional 3rd parameter for the store id. This will then only trigger the Event for a specific store. This is not true for admin Events, these will always be triggered (admin events always start with an admin_ name)
 
 #### Removing your Event
 When your module is uninstalled you will need to ensure that you remove all of the Events that you registered.
 
 *Remove your Event:*
 ```
-$this->model_tool_event->removeHandler('admin_add_product', array(
+$this->model_tool_event->deleteEvent('post.admin.add.product', array(
     'type' => 'module', 
     'code' => 'demo', 
-    'method' => 'sendAdminAlert')
+    'method' => 'eventSendAdminAlert')
 );
 ```
 
 #### Using Events
-Once your Event is registered you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/event/module/demo.php* and the method inside the demo controller class would be `sendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/event/module/demo.php*
-
+Once your Event is registered you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `eventSendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/conrtroller/module/demo.php*
 
 #### Products, Attributes, Categories, Options, Downloads
 | Event name                          | Params                   |
