@@ -14,11 +14,7 @@ $this->load->model('tool/event');
 
 *Register your Event:*
 ```
-$this->model_tool_event->addEvent('post.admin.add.product', array(
-    'type' => 'module', 
-    'code' => 'demo', 
-    'method' => 'sendAdminAlert')
-);
+$this->model_tool_event->addEvent('my_module', 'post.admin.add.product', 'folder/file/method');
 ```
 
 #### Removing your Event
@@ -26,10 +22,7 @@ When your module is uninstalled you will need to ensure that you remove all of t
 
 *Remove your Event:*
 ```
-$this->model_tool_event->deleteEvent('post.admin.add.product', array(
-    'type' => 'module', 
-    'code' => 'demo', 
-    'method' => 'eventSendAdminAlert')
+$this->model_tool_event->deleteEvent('my_module')
 );
 ```
 
