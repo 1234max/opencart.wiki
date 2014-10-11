@@ -14,7 +14,7 @@ Main Feature Differences:
 
 **Has** 
 
-Replace, Before, After, Regex, Offset, Limit, Index
+Replace, Before, After, Regex, Offset, Limit
 
 **Missing**
 
@@ -119,7 +119,6 @@ Search code
 * regex="(true|false)"
 * offset="(number)"
 * limit="(number)"
-* index="(number)"
 
 Example:
 
