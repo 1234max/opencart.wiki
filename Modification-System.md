@@ -117,6 +117,7 @@ Search code
 
 * trim="(true|false)"
 * regex="(true|false)"
+* index="(number)"
 
 Example:
 
@@ -129,10 +130,10 @@ Example:
     <link>http://www.opencart.com</link>
     <file path="catalog/controller/common/home.php">
         <operation>
-            <search trim="true|false" offset="1"><![CDATA[
+            <search trim="true|false" index="1"><![CDATA[
             $data['column_left'] = $this->load->controller('common/column_left');
             ]]></search>
-            <add position="replace"><![CDATA[
+            <add position="replace" offset="1"><![CDATA[
             test123
             ]]></add>
         </operation>
