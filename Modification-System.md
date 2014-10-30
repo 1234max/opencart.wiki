@@ -117,7 +117,6 @@ Search code
 
 * trim="(true|false)"
 * regex="(true|false)"
-* index="(number)"
 
 Example:
 
