@@ -14,17 +14,17 @@ Main Feature Differences:
 
 **Has** 
 
-Replace, Before, After, Regex, Offset, Limit
+Replace, Before, After, Regex, Offset, Limit, ignoreif, error
 
 **Missing**
 
-ignoreif, log
+Attributes top, bottom, ibefore, iafter
 
 You should check the XML section of the documentation to see OCMODS full feature list.
 
 VQMOD project home page can be found here:
 
-https://code.google.com/p/vqmod/
+https://github.com/vqmod/vqmod/wiki/Scripting
 
 ## OCMOD Files
 
@@ -117,8 +117,7 @@ Search code
 
 * trim="(true|false)"
 * regex="(true|false)"
-* offset="(number)"
-* limit="(number)"
+* index="(number)"
 
 Example:
 
@@ -131,7 +130,7 @@ Example:
     <link>http://www.opencart.com</link>
     <file path="catalog/controller/common/home.php">
         <operation>
-            <search trim="true|false" offset="1" limit="2"><![CDATA[
+            <search trim="true|false" offset="1"><![CDATA[
             $data['column_left'] = $this->load->controller('common/column_left');
             ]]></search>
             <add position="replace"><![CDATA[
@@ -148,7 +147,9 @@ The code to replace the search with.
 
 **Allowed Attributes**
 
+* trim="(true|false)"
 * position="(Replace|Before|After)" 
+* offset="(number)"
 
 (note position can not be used if regex is set to true in the search attribute).
 
@@ -162,10 +163,10 @@ Example
     <link>http://www.opencart.com</link>
     <file path="catalog/controller/common/home.php">
         <operation>
-            <search trim="true|false" offset="1" limit="2"><![CDATA[
+            <search trim="true|false"><![CDATA[
             $data['column_left'] = $this->load->controller('common/column_left');
             ]]></search>
-            <add position="Replace|Before|After"><![CDATA[
+            <add position="Replace|Before|After" trim="true|false" offset="2"><![CDATA[
             test123
             ]]></add>
         </operation>
@@ -174,6 +175,10 @@ Example
 ```
 
 ##### Regex
+
+**Allowed Attributes**
+
+* limit="(number)"
 
 Example:
 
@@ -186,7 +191,7 @@ Example:
     <link>http://www.opencart.com</link>
     <file path="system/{engine,library}/{action,loader,config,language}*.php">
         <operation>
-            <search regex="true" limit="3"><![CDATA[
+            <search regex="true" limit="1"><![CDATA[
             ~(require|include)(_once)?\(([^)]+)~
             ]]></search>
             <add><![CDATA[
