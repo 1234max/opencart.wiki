@@ -31,21 +31,21 @@ Once your Event is registered you need to ensure that the controller method exis
 #### Products, Attributes, Categories, Options, Downloads
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.product               | (array)data              |
-| post.admin.add.product              | (int)product_id          |
-| pre.admin.edit.product              | (array)data              |
-| post.admin.edit.product             | (int)product_id          |
-| pre.admin.delete.product            | (int)product_id          |
-| post.admin.delete.product           | (int)product_id          |
-| pre.admin.add.attribute             | (array)data              |
-| post.admin.add.attribute            | (int)attribute_id        |
-| pre.admin.edit.attribute            | (array)data              |
-| post.admin.edit.attribute           | (int)attribute_id        |
-| pre.admin.delete.attribute          | (int)attribute_id        |
-| post.admin.delete.attribute         | (int)attribute_id        |
-| pre.admin.add.attribute.group       | (array)data              |
-| post.admin.add.attribute.group      | (int)attribute_group_id  |
-| pre.admin.edit.attribute.group      | (array)data              |
+| pre.admin.product.add               | (array)data              |
+| post.admin.product.add              | (int)product_id          |
+| pre.admin.product.edit              | (array)data              |
+| post.admin.product.edit             | (int)product_id          |
+| pre.admin.product.delete            | (int)product_id          |
+| post.admin.product.delete           | (int)product_id          |
+| pre.admin.attribute.add             | (array)data              |
+| post.admin.attribute.add            | (int)attribute_id        |
+| pre.admin.attribute.edit            | (array)data              |
+| post.admin.attribute.edit           | (int)attribute_id        |
+| pre.admin.attribute.delete          | (int)attribute_id        |
+| post.admin.attribute.delete         | (int)attribute_id        |
+| pre.admin.attribute.group.add       | (array)data              |
+| post.admin.attribute.group.add      | (int)attribute_group_id  |
+| pre.admin.attribute.group.edit      | (array)data              |
 | post.admin.edit.attribute.group     | (int)attribute_group_id  |
 | pre.admin.delete.attribute.group    | (int)attribute_group_id  |
 | post.admin.delete.attribute.group   | (int)attribute_group_id  |
