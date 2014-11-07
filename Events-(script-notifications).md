@@ -193,12 +193,12 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.customer.password.edit    |                          |
 | pre.customer.newsletter.edit   |                          |
 | pre.customer.newsletter.edit   |                          |
-| pre.customer.add.address       | (array)data              |
-| post.customer.add.address      | (int)address_id          |
-| pre.customer.edit.address      | (array)data              |
-| post.customer.edit.address     | (int)address_id          |
-| pre.customer.delete.address    | (int)address_id          |
-| post.customer.delete.address   | (int)address_id          |
+| pre.customer.address.add       | (array)data              |
+| post.customer.address.add      | (int)address_id          |
+| pre.customer.address.edit      | (array)data              |
+| post.customer.address.edit     | (int)address_id          |
+| pre.customer.address.delete    | (int)address_id          |
+| post.customer.address.delete   | (int)address_id          |
 | pre.return.add                 | (array)data              |
 | post.return.add                | (int)return_id           |
 | pre.review.add                 | (array)data              |
@@ -211,12 +211,12 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.affiliate.add             | (int)affiliate_id        |
 | pre.affiliate.edit             | (array)data              |
 | post.affiliate.edit            | (int)affiliate_id        |
-| pre.affiliate.edit.payment     | (array)data              |
-| post.affiliate.edit.payment    | (int)affiliate_id        |
-| pre.affiliate.edit.password    | (int)affiliate_id        |
-| post.affiliate.edit.password   | (int)affiliate_id        |
-| pre.affiliate.add.transaction  | (array)data              |
-| post.affiliate.add.transaction | (int)affiliate_transaction_id |
+| pre.affiliate.payment.edit     | (array)data              |
+| post.affiliate.payment.edit    | (int)affiliate_id        |
+| pre.affiliate.password.edit    | (int)affiliate_id        |
+| post.affiliate.password.edit   | (int)affiliate_id        |
+| pre.affiliate.transaction.add  | (array)data              |
+| post.affiliate.transaction.add | (int)affiliate_transaction_id |
 
 #### Order Events
 | Event name                     | Params                   |
