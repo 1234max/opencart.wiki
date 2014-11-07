@@ -43,30 +43,30 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.admin.attribute.edit           | (int)attribute_id        |
 | pre.admin.attribute.delete          | (int)attribute_id        |
 | post.admin.attribute.delete         | (int)attribute_id        |
-| pre.admin.attribute.group.add       | (array)data              |
-| post.admin.attribute.group.add      | (int)attribute_group_id  |
-| pre.admin.attribute.group.edit      | (array)data              |
-| post.admin.edit.attribute.group     | (int)attribute_group_id  |
-| pre.admin.delete.attribute.group    | (int)attribute_group_id  |
-| post.admin.delete.attribute.group   | (int)attribute_group_id  |
-| pre.admin.add.category              | (array)data              |
-| post.admin.add.category             | (int)category_id         |
-| pre.admin.edit.category             | (array)data              |
-| post.admin.edit.category            | (int)category_id         |
-| pre.admin.delete.category           | (int)category_id         |
-| post.admin.delete.category          | (int)category_id         |
-| pre.admin.add.option                | (array)data              |
-| post.admin.add.option               | (int)option_id           |
-| pre.admin.edit.option               | (array)data              |
-| post.admin.edit.option              | (int)option_id           |
-| pre.admin.delete.option             | (int)option_id           |
-| post.admin.delete.option            | (int)option_id           |
-| pre.admin.add.download              | (array)data              |
-| post.admin.add.download             | (int)download_id         |
-| pre.admin.edit.download             | (array)data              |
-| post.admin.edit.download            | (int)download_id         |
-| pre.admin.delete.download           | (int)download_id         |
-| post.admin.delete.download          | (int)download_id         |
+| pre.admin.attribute_group.add       | (array)data              |
+| post.admin.attribute_group.add      | (int)attribute_group_id  |
+| pre.admin.attribute_group.edit      | (array)data              |
+| post.admin.attribute_group.edit     | (int)attribute_group_id  |
+| pre.admin.attribute_group.delete    | (int)attribute_group_id  |
+| post.admin.attribute_group.delete   | (int)attribute_group_id  |
+| pre.admin.category.add              | (array)data              |
+| post.admin.category.add             | (int)category_id         |
+| pre.admin.category.edit             | (array)data              |
+| post.admin.category.edit            | (int)category_id         |
+| pre.admin.category.delete           | (int)category_id         |
+| post.admin.category.delete          | (int)category_id         |
+| pre.admin.option.add                | (array)data              |
+| post.admin.option.add               | (int)option_id           |
+| pre.admin.option.edit               | (array)data              |
+| post.admin.option.edit              | (int)option_id           |
+| pre.admin.option.delete             | (int)option_id           |
+| post.admin.option.delete            | (int)option_id           |
+| pre.admin.download.add              | (array)data              |
+| post.admin.download.add             | (int)download_id         |
+| pre.admin.download.edit             | (array)data              |
+| post.admin.download.edit            | (int)download_id         |
+| pre.admin.download.delete           | (int)download_id         |
+| post.admin.download.delete          | (int)download_id         |
 
 #### Information, Banners and Layouts
 | Event name                          | Params                   |
@@ -77,106 +77,106 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.admin.edit.information             | (int)information_id      |
 | pre.admin.delete.information            | (int)information_id      |
 | post.admin.delete.information           | (int)information_id      |
-| pre.admin.add.banner                    | (array)data              |
-| post.admin.add.banner                   | (int)banner_id           |
-| pre.admin.edit.banner                   | (array)data              |
-| post.admin.edit.banner                  | (int)banner_id           |
-| pre.admin.delete.banner                 | (int)banner_id           |
-| post.admin.delete.banner                | (int)banner_id           |
-| pre.admin.add.layout                    | (array)data              |
-| post.admin.add.layout                   | (int)layout_id           |
-| pre.admin.edit.layout                   | (array)data              |
-| post.admin.edit.layout                  | (int)layout_id           |
-| pre.admin.delete.layout                 | (int)layout_id           |
-| post.admin.delete.layout                | (int)layout_id           |
+| pre.admin.banner.add                    | (array)data              |
+| post.admin.banne.addr                   | (int)banner_id           |
+| pre.admin.banner.edit                   | (array)data              |
+| post.admin.banner.edit                  | (int)banner_id           |
+| pre.admin.banner.delete                 | (int)banner_id           |
+| post.admin.banner.delete                | (int)banner_id           |
+| pre.admin.layout.add                    | (array)data              |
+| post.admin.layout.add                   | (int)layout_id           |
+| pre.admin.layout.edit                   | (array)data              |
+| post.admin.layout.edit                  | (int)layout_id           |
+| pre.admin.layout.delete                 | (int)layout_id           |
+| post.admin.layout.delete                | (int)layout_id           |
 
 #### Filters
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.filter                    |                          |
-| post.admin.add.filter                   | (int)filter_id           |
-| pre.admin.edit.filter                   |                          |
-| post.admin.edit.filter                  | (int)filter_id           |
-| pre.admin.delete.filter                 | (int)filter_id           |
-| post.admin.delete.filter                | (int)filter_id           |
+| pre.admin.filter.add                    |                          |
+| post.admin.filter.add                   | (int)filter_id           |
+| pre.admin.filter.edit                   |                          |
+| post.admin.filter.edit                  | (int)filter_id           |
+| pre.admin.filter.delete                 | (int)filter_id           |
+| post.admin.filter.delete                | (int)filter_id           |
 
 #### Manufacturers
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.manufacturer              |                          |
-| post.admin.add.manufacturer             | (int)manufacturer_id     |
-| pre.admin.edit.manufacturer             |                          |
-| post.admin.edit.manufacturer            | (int)manufacturer_id     |
-| pre.admin.delete.manufacturer           | (int)manufacturer_id     |
-| post.admin.delete.manufacturer          | (int)manufacturer_id     |
+| pre.admin.manufacturer.add              |                          |
+| post.admin.manufacturer.add             | (int)manufacturer_id     |
+| pre.admin.manufacturer.edit             |                          |
+| post.admin.manufacturer.edit            | (int)manufacturer_id     |
+| pre.admin.manufacturer.delete           | (int)manufacturer_id     |
+| post.admin.manufacturer.delete          | (int)manufacturer_id     |
 
 #### Recurring profiles
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.recurring                 | (array)data              |
-| post.admin.add.recurring                | (int)recurring_id        |
-| pre.admin.edit.recurring                | (array)data              |
-| post.admin.edit.recurring               | (int)recurring_id        |
-| pre.admin.delete.recurring              | (int)recurring_id        |
-| post.admin.delete.recurring             | (int)recurring_id        |
+| pre.admin.recurring.add                 | (array)data              |
+| post.admin.recurring.add                | (int)recurring_id        |
+| pre.admin.recurring.edit                | (array)data              |
+| post.admin.recurring.edit               | (int)recurring_id        |
+| pre.admin.recurring.delete              | (int)recurring_id        |
+| post.admin.recurring.delete             | (int)recurring_id        |
 
 #### Reviews
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.review                    | (array)data              |
-| post.admin.add.review                   | (int)review_id           |
-| pre.admin.edit.review                   | (array)data              |
-| post.admin.edit.review                  | (int)review_id           |
-| pre.admin.delete.review                 | (int)review_id           |
-| post.admin.delete.review                | (int)review_id           |
+| pre.admin.review.add                    | (array)data              |
+| post.admin.review.add                   | (int)review_id           |
+| pre.admin.review.edit                   | (array)data              |
+| post.admin.review.edit                  | (int)review_id           |
+| pre.admin.review.delete                 | (int)review_id           |
+| post.admin.review.delete                | (int)review_id           |
 
 #### Marketing
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.marketing                 |                          |
-| post.admin.add.marketing                | (int)marketing_id        |
-| pre.admin.edit.marketing                |                          |
-| post.admin.edit.marketing               | (int)marketing_id        |
-| pre.admin.delete.marketing              | (int)marketing_id        |
-| post.admin.delete.marketing             | (int)marketing_id        |
+| pre.admin.marketing.add                 |                          |
+| post.admin.marketing.add                | (int)marketing_id        |
+| pre.admin.marketing.edit                |                          |
+| post.admin.marketing.edit               | (int)marketing_id        |
+| pre.admin.marketing.delete              | (int)marketing_id        |
+| post.admin.marketing.delete             | (int)marketing_id        |
 
 #### Coupons
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.coupon                    | (array)data              |
-| post.admin.add.coupon                   | (int)coupon_id           |
-| pre.admin.edit.coupon                   | (array)data              |
-| post.admin.edit.coupon                  | (int)coupon_id           |
-| pre.admin.delete.coupon                 | (int)coupon_id           |
-| post.admin.delete.coupon                | (int)coupon_id           |
+| pre.admin.coupon.add                    | (array)data              |
+| post.admin.coupon.add                   | (int)coupon_id           |
+| pre.admin.coupon.edit                   | (array)data              |
+| post.admin.coupon.edit                  | (int)coupon_id           |
+| pre.admin.coupon.delete                 | (int)coupon_id           |
+| post.admin.coupon.delete                | (int)coupon_id           |
 
 #### Stores and backups
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.store                     |                          |
-| post.admin.add.store                    | (int)store_id            |
-| pre.admin.edit.store                    |                          |
-| post.admin.edit.store                   | (int)store_id            |
-| pre.admin.delete.store                  | (int)store_id            |
-| post.admin.delete.store                 | (int)store_id            |
+| pre.admin.store.add                     |                          |
+| post.admin.store.add                    | (int)store_id            |
+| pre.admin.store.edit                    |                          |
+| post.admin.store.edit                   | (int)store_id            |
+| pre.admin.store.delete                  | (int)store_id            |
+| post.admin.store.delete                 | (int)store_id            |
 | pre.admin.backup                        | (array)tables            |
 | post.admin.backup                       |                          |
 
 #### Affiliates
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.affiliate                 | (array)data              |
-| post.admin.add.affiliate                | (int)affiliate_id        |
-| pre.admin.edit.affiliate                | (array)data              |
-| post.admin.edit.affiliate               | (int)affiliate_id        |
-| pre.admin.delete.affiliate              | (int)affiliate_id        |
-| post.admin.delete.affiliate             | (int)affiliate_id        |
-| pre.admin.approve.affiliate             | (int)affiliate_id        |
-| post.admin.approve.affiliate            | (int)affiliate_id        |
-| pre.admin.add.affiliate.transaction     | (int)affiliate_id        |
-| post.admin.add.affiliate.transaction    | (int)affiliate_transaction_id |
-| pre.admin.delete.affiliate.transaction  | (int)order_id            |
-| post.admin.delete.affiliate.transaction | (int)order_id            |
+| pre.admin.affiliate.add                 | (array)data              |
+| post.admin.affiliate.add                | (int)affiliate_id        |
+| pre.admin.affiliate.edit                | (array)data              |
+| post.admin.affiliate.edit               | (int)affiliate_id        |
+| pre.admin.affiliate.delete              | (int)affiliate_id        |
+| post.admin.affiliate.delete             | (int)affiliate_id        |
+| pre.admin.affiliate.approve             | (int)affiliate_id        |
+| post.admin.affiliate.approve            | (int)affiliate_id        |
+| pre.admin.affiliate.transaction.add     | (int)affiliate_id        |
+| post.admin.affiliate.transaction.add    | (int)affiliate_transaction_id |
+| pre.admin.affiliate.transaction.delete  | (int)order_id            |
+| post.admin.affiliate.transaction.delete | (int)order_id            |
 
 #### Customer Events
 | Event name                     | Params                   |
@@ -189,10 +189,10 @@ Once your Event is registered you need to ensure that the controller method exis
 | post.customer.add              | (int)customer_id         |
 | pre.customer.edit              | (array)data              |
 | post.customer.edit             | (int)customer_id         |
-| pre.customer_edit_password     |                          |
-| post.customer.edit.password    |                          |
-| pre.customer.edit_newsletter   |                          |
-| pre.customer.edit_newsletter   |                          |
+| pre.customer.password.edit     |                          |
+| post.customer.password.edit    |                          |
+| pre.customer.newsletter.edit   |                          |
+| pre.customer.newsletter.edit   |                          |
 | pre.customer.add.address       | (array)data              |
 | post.customer.add.address      | (int)address_id          |
 | pre.customer.edit.address      | (array)data              |
