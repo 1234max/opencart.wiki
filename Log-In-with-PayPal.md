@@ -1,3 +1,5 @@
+> IMPORTANT: For store owners using OpenCart 2.0.0.0, this module has a small bug causing the Log in with PayPal button to produce an error. To fix, open catalog/controller/module/pp_login.php and change 'recurring' to 'profile' on line 37. Commit: https://github.com/opencart/opencart/commit/8a7aa15ead3a66ff246e90a10f71e9c2e2551df8. This is fixed on 2.0.0.1 onwards
+
 ### **Installation**
 
 1. To install, log in to your OpenCart admin area and navigate to Extensions > Modules > Log In with PayPal. Click install (Plus icon).
