@@ -91,7 +91,7 @@ Example OCMOD file:
 
 #### File
 
-The modification system uses PHP function glob with the BRACE flag
+You can set multiple file locations by spiting up the file locations using commas. The modification system uses PHP function glob. (BRACE flag has been removed.)
 
 http://hk1.php.net/manual/en/function.glob.php
 
