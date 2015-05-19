@@ -35,7 +35,7 @@ _OpenCart_
 4. Copy the Return URL and paste this in to PayPal under app redirect URLs
 5. Use the table at the bottom to choose where the button will appear.
 
-Please note: Sandbox and Live use completely different Client ID and Secret credentials. Also, you have to set the return URL and scopes for both Sandbox and Live. Use the toggle in the top right corner of your PayPal app to flick between Live and Sandbox. Live credentials are only available for Premier or Business accounts.
+> Please note: Sandbox and Live use completely different Client ID and Secret credentials. Also, you have to set the return URL and scopes for both Sandbox and Live. Use the toggle in the top right corner of your PayPal app to flick between Live and Sandbox. Live credentials are only available for Premier or Business accounts.
 
 **Common Problems**
 
