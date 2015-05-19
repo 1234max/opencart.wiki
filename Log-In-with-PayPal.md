@@ -9,8 +9,8 @@
 _PayPal_
 
 1. Go to developer.paypal.com and log in using your PayPal account.
-2. Click Create App. Fill in the App name, choose a Sandbox developer account to link to and click Create App. 
-3. Scroll down to App Capabilities and click Advanced Options for Log In with PayPal.
+2. Click Dashboard and then click Create App. Fill in the App name, choose a Sandbox developer account to link to and click Create App. 
+3. Scroll down to App Settings (you'll fill in the return URL shortly), tick Log In with PayPal and click Advanced Options for Log In with PayPal.
 4. The following scopes have to be set for the module to work:
 
 Personal Information
@@ -34,3 +34,5 @@ _OpenCart_
 3. Fill out the rest of the form.
 4. Copy the Return URL and paste this in to PayPal under app redirect URLs
 5. Use the table at the bottom to choose where the button will appear.
+
+Please note: Sandbox and Live use completely different Client ID and Secret credentials. Also, you have to set the return URL and scopes for both Sandbox and Live. Use the toggle in the top right corner of your PayPal app to flick between Live and Sandbox. Live credentials are only available for Premier or Business accounts.
