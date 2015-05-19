@@ -38,4 +38,5 @@ _OpenCart_
 Please note: Sandbox and Live use completely different Client ID and Secret credentials. Also, you have to set the return URL and scopes for both Sandbox and Live. Use the toggle in the top right corner of your PayPal app to flick between Live and Sandbox. Live credentials are only available for Premier or Business accounts.
 
 **Common Problems**
+
 When you edit your return URL in PayPal, sometimes this doesn't update straight away. Try again in a couple of hours and use a different browser.
