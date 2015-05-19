@@ -33,7 +33,8 @@ _OpenCart_
 2. Fill in the Client ID and Secret from the PayPal app you just created.
 3. Fill out the rest of the form.
 4. Copy the Return URL and paste this in to PayPal under app redirect URLs
-5. Use the table at the bottom to choose where the button will appear.
+5. Navigate to System > Design > Layouts and edit the layout where you want the button to appear.
+6. Click the plus button under the Module table and choose Log In with PayPal. Click Save.
 
 > Please note: Sandbox and Live use completely different Client ID and Secret credentials. Also, you have to set the return URL and scopes for both Sandbox and Live. Use the toggle in the top right corner of your PayPal app to flick between Live and Sandbox. Live credentials are only available for Premier or Business accounts.
 
