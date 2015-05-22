@@ -71,14 +71,14 @@ Once your Event is registered you need to ensure that the controller method exis
 #### Information, Banners and Layouts
 | Event name                          | Params                   |
 | ------------------------------------|:------------------------:|
-| pre.admin.add.information               | (array)data              |
-| post.admin.add.information              | (int)information_id      |
-| pre.admin.edit.information              | (array)data              |
-| post.admin.edit.information             | (int)information_id      |
-| pre.admin.delete.information            | (int)information_id      |
-| post.admin.delete.information           | (int)information_id      |
+| pre.admin.information.add               | (array)data              |
+| post.admin.information.add              | (int)information_id      |
+| pre.admin.information.edit              | (array)data              |
+| post.admin.information.edit             | (int)information_id      |
+| pre.admin.information.delete            | (int)information_id      |
+| post.admin.information.delete           | (int)information_id      |
 | pre.admin.banner.add                    | (array)data              |
-| post.admin.banne.addr                   | (int)banner_id           |
+| post.admin.banner.add                   | (int)banner_id           |
 | pre.admin.banner.edit                   | (array)data              |
 | post.admin.banner.edit                  | (int)banner_id           |
 | pre.admin.banner.delete                 | (int)banner_id           |
