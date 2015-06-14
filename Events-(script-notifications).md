@@ -9,7 +9,7 @@ When your module is installed you will want to register all events that your scr
 
 *Load the model:*
 ```
-$this->load->model('tool/event');
+$this->load->model('extension/event');
 ```
 
 *Register your Event:*
