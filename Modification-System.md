@@ -106,8 +106,10 @@ Direct file path.
 Using braces allows for selecting multiple files and not having to repeat the code operation multiple times.
 
 ```
-<file path="system/{engine,library}/{action,loader,config,language}*.php">
+<file path="system/engine/action.php,system/engine/loader.php,system/library/config.php,system/library/language.php">
 ```
+
+please note that all file paths must start with either admin, catalog or system. you can also use wildcard *
 
 #### Search
 
