@@ -91,7 +91,7 @@ Example OCMOD file:
 
 #### File
 
-You can set multiple file locations by spiting up the file locations using commas. The modification system uses PHP function glob. (BRACE flag has been removed.)
+You can set multiple file locations by spiting up the file locations using commas. The modification system uses PHP function glob.
 
 http://hk1.php.net/manual/en/function.glob.php
 
@@ -109,7 +109,12 @@ Using braces allows for selecting multiple files and not having to repeat the co
 <file path="system/engine/action.php|system/engine/loader.php|system/library/config.php|system/library/language.php">
 ```
 
+also allows braces
+
+```
+<file path="system/{engine,library}/{action,loader,config,language}*.php">
 please note that all file paths must start with either admin, catalog or system. you can also use wildcard *
+```
 
 #### Search
 
