@@ -113,8 +113,9 @@ also allows braces
 
 ```
 <file path="system/{engine,library}/{action,loader,config,language}*.php">
-please note that all file paths must start with either admin, catalog or system. you can also use wildcard *
 ```
+
+please note that all file paths must start with either admin, catalog or system. you can also use wildcard *
 
 #### Search
 
