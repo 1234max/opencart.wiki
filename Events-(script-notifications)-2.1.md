@@ -8,19 +8,19 @@ Since 2.1+ the events system has been updated so that controllers, models, views
 ## Registering your Events
 When your module is installed you will want to register all events that your script needs.
 
-*Load the model*
+**Load the model**
 
 ```
 $this->load->model('extension/event');
 ```
 
-*Register your Event*
+**Register your Event**
 
 ```
 $this->model_extension_event->addEvent(code, trigger, action);
 ```
 
-Example
+**Example**
 
 ```
 $this->model_extension_event->addEvent('my_theme', 'catalog/controller/catalog/product/before', 'my_theme/product');
