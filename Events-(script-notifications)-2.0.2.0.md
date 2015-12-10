@@ -4,7 +4,7 @@ In 2.1+ we have added a new events system, these are method notifications/hooks 
 
 Since 2.1.0 the events system has been updated so that controllers, models, views, language and config can have an event attached to them. Before the update only model data could be overridden. 
 
-# Registering your Events
+## Registering your Events
 When your module is installed you will want to register all events that your script needs.
 
 *Load the model*
