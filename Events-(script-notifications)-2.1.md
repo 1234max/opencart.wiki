@@ -70,7 +70,7 @@ Sets weather the event is triggered before or after the file is loaded or method
 
 #### Action
 
-Actions are controllers. Controllers are the is the only type you can load. You need to set which controller to called. 
+Actions call controllers. Within the controller you can manipulate the input output data of the controller, model, view being called.
 
 **Example**
 
