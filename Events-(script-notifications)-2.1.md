@@ -1,5 +1,5 @@
 ## What are events?
-In 2.1+ we have added a new events system, these are hooks that can be called before and after events such as a template being loaded. They give the abality to multiple the data before ad
+In 2.1+ we have added a new events system, these are hooks that can be called before and after events such as a controller method call, models being called or templates being loaded. They give the ability to multiple the data before ad
 
 **NOTE**
 
