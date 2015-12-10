@@ -25,6 +25,12 @@ Example
 ```
 $this->model_extension_event->addEvent('my_theme', 'catalog/controller/catalog/product/before', 'my_theme/product');
 ```
+#### code
+Code should be a unique code that is unique only to your extensions. you could use your OpenCart username then the name of the extension. the code is used to you can delete the event you have added should the user decide to uninstall your extension.
+
+#### trigger
+
+Trigger is the call being made to the controller, view, model, language, config file
 
 ## Removing your Event
 When your module is uninstalled you will need to ensure that you remove all of the events that you registered.
@@ -34,16 +40,13 @@ When your module is uninstalled you will need to ensure that you remove all of t
 $this->model_extension_event->deleteEvent('my_theme');
 ```
 
+
+
 ## Using Events
 Before you register an event you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `eventSendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/controller/module/demo.php*
 
 
-###### code
-Code should be a unique code that is unique only to your extensions. you could use your OpenCart username then the name of the extension. the code is used to you can delete the event you have added should the user decide to uninstall your extension.
 
-###### trigger
-
-Trigger is the call being made to the controller, view, model, language, config file
 
 ###### Controller
 
