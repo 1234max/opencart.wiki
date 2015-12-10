@@ -18,8 +18,27 @@ $this->load->model('extension/event');
 
 *Register your Event:*
 ```
-$this->model_extension_event->addEvent('your extensions unique code', 'admin/controller/catalog/product/addProduct/before', 'folder/file/method');
+$this->model_extension_event->addEvent(code, trigger, action);
 ```
+
+Example
+
+```
+$this->model_extension_event->addEvent('my_theme', 'catalog/controller/catalog/product/before', 'folder/file/method');
+```
+
+#####
+code
+
+trigger
+
+action
+
+'folder/file/method'
+
+
+
+$code
 
 #### Removing your Event
 When your module is uninstalled you will need to ensure that you remove all of the Events that you registered.
