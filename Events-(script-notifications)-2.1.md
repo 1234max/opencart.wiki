@@ -40,7 +40,7 @@ Trigger is the call being made to the controller, model, view, language or confi
 
 The trigger is made up of many parts:
 
-application / type / folder / file / method
+application / type / folder / file / method / before or after
 
 ##### Application
 Needs to be set to catalog or admin.
@@ -48,16 +48,25 @@ Needs to be set to catalog or admin.
 ##### Type
 Needs to be:
 
-controller
-model
-view
-language
-config
+* controller
+* model
+* view
+* language
+* config
 
 ##### Folder
 Folder is optional depending if the path of the file being loaded is within a subfolder or not.
 
 ##### File
+File name being called.
+
+##### Method
+Method is only used with controllers and models. 
+
+If the type being called is a controller or model then the method
+
+##### Before / After
+
 
 
 #### action
