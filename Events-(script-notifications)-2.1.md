@@ -46,6 +46,8 @@ application / type / folder / file / method
 Needs to be set to catalog or admin.
 
 ##### Type
+Needs to be:
+
 controller
 model
 view
