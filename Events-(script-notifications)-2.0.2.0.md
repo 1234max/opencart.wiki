@@ -4,7 +4,7 @@ In 2.1+ we have added a new events system, these are method notifications/hooks 
 
 Since 2.1.0 the events system has been updated so that all models, views and controllers can be overridden. Before the update only model data could be overridden. 
   
-> Why use Events? We have vQmod/OCmod that can do this for us...
+**Why use Events? We have vQmod/OCmod that can do this for us...**
 
 Code level changes can easily conflict, if 2 or more modules want to change some code you will run into conflicts very easily. Using Events you reduce this risk as each portion of code is isolated that does not modify any core code.
 
