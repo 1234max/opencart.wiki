@@ -17,6 +17,7 @@ $this->load->model('extension/event');
 ```
 
 *Register your Event:*
+
 ```
 $this->model_extension_event->addEvent(code, trigger, action);
 ```
