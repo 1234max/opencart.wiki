@@ -81,7 +81,7 @@ If no method is set then it will call index.
 ## Removing your Event
 When your module is uninstalled you will need to ensure that you remove all of the events that you registered.
 
-*Remove your Event:*
+**Remove your Event**
 ```
 $this->model_extension_event->deleteEvent('my_theme');
 ```
@@ -99,11 +99,3 @@ Before you register an event you need to ensure that the controller method exist
 ###### Model
 
 ###### View
-
-
-
-
-
-
-
-$code
