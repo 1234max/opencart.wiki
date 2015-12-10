@@ -28,7 +28,7 @@ $this->model_extension_event->addEvent('my_theme', 'catalog/controller/catalog/p
 #### Code
 Code should be a unique code that is unique only to your extensions. you could use your OpenCart username then the name of the extension.
 
-Example: 
+**Example**
 
 username_theme 
 
@@ -36,7 +36,7 @@ The code is also used to delete the event you have added should the user decide 
 
 #### Trigger
 
-Trigger is the call being made to the controller, view, model, language, config file
+Trigger is the call being made to the controller, model, view, language or config file being called or loaded.
 
 #### action
 
