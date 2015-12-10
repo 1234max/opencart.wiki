@@ -68,7 +68,7 @@ The event trigger when a controller or model method is called. Controllers dont 
 
 Sets weather the event is triggered before or after the file is loaded or method called.
 
-#### action
+#### Action
 
 Actions are controllers. Controllers are the is the only type you can load. You need to set which controller to called. 
 
