@@ -31,7 +31,7 @@ When your module is uninstalled you will need to ensure that you remove all of t
 
 *Remove your Event:*
 ```
-$this->model_extension_event->deleteEvent('my_module');
+$this->model_extension_event->deleteEvent('my_theme');
 ```
 
 ## Using Events
