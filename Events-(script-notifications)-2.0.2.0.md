@@ -24,6 +24,19 @@ Example
 ```
 $this->model_extension_event->addEvent('my_theme', 'catalog/controller/catalog/product/before', 'my_theme/product');
 ```
+
+## Removing your Event
+When your module is uninstalled you will need to ensure that you remove all of the events that you registered.
+
+*Remove your Event:*
+```
+$this->model_extension_event->deleteEvent('my_module');
+```
+
+#### Using Events
+Once your Event is registered you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `eventSendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/controller/module/demo.php*
+
+
 ##### Using Events
 
 ###### code
@@ -48,14 +61,3 @@ Trigger is the call being made to the controller, view, model, language, config 
 
 
 $code
-
-#### Removing your Event
-When your module is uninstalled you will need to ensure that you remove all of the Events that you registered.
-
-*Remove your Event:*
-```
-$this->model_extension_event->deleteEvent('my_module');
-```
-
-#### Using Events
-Once your Event is registered you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `eventSendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/controller/module/demo.php*
