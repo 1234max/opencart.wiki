@@ -70,7 +70,13 @@ Sets weather the event is triggered before or after the file is loaded or method
 
 #### action
 
-'folder/file/method'
+Actions are controllers. Controllers are the is the only type you can load. You need to set which controller to called. 
+
+**Example**
+
+folder/file/method
+
+If no method is set then it will call index.
 
 ## Removing your Event
 When your module is uninstalled you will need to ensure that you remove all of the events that you registered.
