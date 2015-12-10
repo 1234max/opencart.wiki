@@ -62,11 +62,11 @@ File name being called.
 ##### Method
 Method is only used with controllers and models. 
 
-If the type being called is a controller or model then the method
+The event trigger when a controller or model method is called. Controllers dont always require method but models do.
 
 ##### Before / After
 
-
+Sets weather the event is triggered before or after the file is loaded or method called.
 
 #### action
 
