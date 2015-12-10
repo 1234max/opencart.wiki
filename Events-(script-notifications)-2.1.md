@@ -38,6 +38,26 @@ The code is also used to delete the event you have added should the user decide 
 
 Trigger is the call being made to the controller, model, view, language or config file being called or loaded.
 
+The trigger is made up of many parts:
+
+application / type / folder / file / method
+
+##### Application
+Needs to be set to catalog or admin.
+
+##### Type
+controller
+model
+view
+language
+config
+
+##### Folder
+Folder is optional depending if the path of the file being loaded is within a subfolder or not.
+
+##### File
+
+
 #### action
 
 'folder/file/method'
