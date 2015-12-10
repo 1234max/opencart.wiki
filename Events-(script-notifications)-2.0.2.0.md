@@ -33,7 +33,15 @@ Code should be a unique code that is unique only to your extensions. you could u
 
 ##### trigger
 
-Trigger is the callbeing made to the controller, view, model, language, config file
+Trigger is the call being made to the controller, view, model, language, config file
+
+###### Controller
+
+###### Model
+
+###### View
+
+
 
 ##### action
 
