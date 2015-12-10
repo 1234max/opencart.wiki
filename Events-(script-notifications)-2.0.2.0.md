@@ -18,7 +18,7 @@ $this->load->model('extension/event');
 
 *Register your Event:*
 ```
-$this->model_extension_event->addEvent('my_module', 'admin/product.add', 'folder/file/method');
+$this->model_extension_event->addEvent('my_module', 'admin/controller/catalog/product/addProduct/before', 'folder/file/method');
 ```
 
 #### Removing your Event
