@@ -33,11 +33,9 @@ When your module is uninstalled you will need to ensure that you remove all of t
 $this->model_extension_event->deleteEvent('my_module');
 ```
 
-#### Using Events
+### Using Events
 Once your Event is registered you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `eventSendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/controller/module/demo.php*
 
-
-##### Using Events
 
 ###### code
 Code should be a unique code that is unique only to your extensions. you could use your OpenCart username then the name of the extension. the code is used to you can delete the event you have added should the user decide to uninstall your extension.
