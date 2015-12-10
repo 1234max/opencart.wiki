@@ -94,7 +94,13 @@ Before you register an event you need to ensure that the controller method exist
 
 ### Controller
 
-Accepts input 
+#### Parameters
+
+$controller
+The string to be decoded.
+
+$data
+The data being 
 
 ### Model
 
