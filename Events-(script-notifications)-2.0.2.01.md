@@ -1,9 +1,9 @@
+## What are events
+In 2.1+ we have added a new events system, these are hooks that can be called before and after events such as a template being loaded. They give the abality to multiple the data before ad
+
 **NOTE**
 
 Since 2.1+ the events system has been updated so that controllers, models, views, language and config can have an event attached to them. Before the update only model data could be overridden. 
-
-## What are events
-In 2.1+ we have added a new events system, these are hooks that can be called before and after events such as a template being loaded. They give the abality to multiple the data before ad
 
 ## Registering your Events
 When your module is installed you will want to register all events that your script needs.
