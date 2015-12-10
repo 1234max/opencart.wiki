@@ -96,11 +96,14 @@ Before you register an event you need to ensure that the controller method exist
 
 #### Parameters
 
-$controller
-The string to be decoded.
+##### $route
+The route that
 
-$data
+##### $data
 The data being 
+
+#### Return
+If you return the data it will stop any other actions that are 
 
 ### Model
 
