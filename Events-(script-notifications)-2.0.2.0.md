@@ -28,12 +28,13 @@ Example
 $this->model_extension_event->addEvent('my_theme', 'catalog/controller/catalog/product/before', 'folder/file/method');
 ```
 
-#####
-code
+##### code
 
-trigger
 
-action
+
+##### trigger
+
+##### action
 
 'folder/file/method'
 
