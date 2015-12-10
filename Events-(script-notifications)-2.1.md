@@ -87,16 +87,26 @@ $this->model_extension_event->deleteEvent('my_theme');
 ```
 
 ## Using Events
+
+To use and event you must set a trigger.  
+
 Before you register an event you need to ensure that the controller method exists. In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `eventSendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/controller/module/demo.php*
 
-
-
-
 ### Controller
+
+Accepts input 
 
 ### Model
 
 ### View
+
+Input Parameters
+
+Veiw
+the view being loaded
+
+data
+the data
 
 ### Language
 
