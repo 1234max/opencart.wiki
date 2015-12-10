@@ -32,6 +32,10 @@ Code should be a unique code that is unique only to your extensions. you could u
 
 Trigger is the call being made to the controller, view, model, language, config file
 
+#### action
+
+'folder/file/method'
+
 ## Removing your Event
 When your module is uninstalled you will need to ensure that you remove all of the events that you registered.
 
@@ -56,9 +60,7 @@ Before you register an event you need to ensure that the controller method exist
 
 
 
-##### action
 
-'folder/file/method'
 
 
 
