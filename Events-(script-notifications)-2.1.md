@@ -46,7 +46,6 @@ application / type / folder / file / method / before or after
 Needs to be set to catalog or admin.
 
 ##### Type
-Needs to be:
 
 * controller
 * model
