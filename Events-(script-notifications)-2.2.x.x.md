@@ -3,7 +3,7 @@ In 2.2+ we have added a new events system, these are hooks that can be called be
 
 **NOTE**
 
-Since 2.1+ the events system has been updated so that controllers, models, views, language and config can have an event attached to them. Before the update only model data could be overridden. 
+Since 2.2+ the events system has been updated so that controllers, models, views, language and config can have an event attached to them. Before the update only model data could be overridden. 
 
 ## Registering your Events
 When your module is installed you will want to register all events that your script needs.
