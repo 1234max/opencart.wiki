@@ -91,16 +91,15 @@ $this->model_extension_event->deleteEvent('my_theme');
 To use and event you must:
 
 1. Set a trigger.  
-2. Ensure that the event (controller method) being called exists
+1. Ensure that the event (controller method) being called exists
 
-In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `eventSendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/controller/module/demo.php*
 
 ### Controller
 
 #### Parameters
 
 ##### $route
-The route that
+The route that ids being called.
 
 ##### $data
 The data being 
@@ -128,3 +127,6 @@ the data
 The route that
 
 ### Config
+
+
+In the example we have added an event that is triggered when a product is added. The file called would be *admin/controller/module/demo.php* and the method inside the demo controller class would be `eventSendAdminAlert()` and if you wanted to add an event to the front end (catalog) use *catalog/controller/module/demo.php*
