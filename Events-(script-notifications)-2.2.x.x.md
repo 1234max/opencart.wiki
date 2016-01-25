@@ -95,19 +95,19 @@ To use and event you must:
 
 Only controllers can be called by the action. This means if you attach an action to to be triggered when a model event is called it can only call a controller and not another model.
 
-Depending if controllers, models, views, language, or config files are being called or loaded then the data that will .
+Depending if controllers, models, views, language, or config files are being called or loaded then the different types or arguments have to be supplied to the action.
 
-Below
+Examples:
 
 ### Controller
 
-#### Parameters
+#### Parameters (2)
 
 ##### $route
-The route that ids being called.
+The route that is being called.
 
 ##### $data
-The data being 
+The data being being fed into the controller.
 
 #### Return
 If you return the data it will stop any other actions that are 
