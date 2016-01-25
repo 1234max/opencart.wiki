@@ -70,7 +70,7 @@ Sets weather the event is triggered before or after the file is loaded or method
 
 #### Action
 
-Actions call controllers. Within the controller you can manipulate the input output data of the controller, model, view being called.
+Action is an object that has in its constructor the route to the action controller being called. Within the controller you can manipulate the route, data, arguments and return of data of the controller, model, view being called.
 
 **Example**
 
@@ -91,7 +91,7 @@ $this->model_extension_event->deleteEvent('my_theme');
 To use and event you must:
 
 1. Set a trigger.  
-1. Ensure that the event (controller method) being called exists
+1. Ensure that the action (controller) being called exists
 
 
 ### Controller
