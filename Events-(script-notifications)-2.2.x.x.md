@@ -95,9 +95,9 @@ To use and event you must:
 1. Set a trigger.  
 1. Ensure that the action (controller) being called by the event trigger exists.
 
-Only controllers can be called by the action. This means if you attach an action to to be triggered when a model event is called it can only call a controller and not another model.
+Only controllers can be called by the action. This means if you attach an action to be triggered when a model event is called it can only call a controller and not another model.
 
-Depending if a class beg loaded or called controller, model, view, language or config file is being called action being called  arguments have to be supplied to the action.
+Depending if a class being loaded or called controller, model, view, language or config file is being called action being called arguments have to be supplied to the action.
 
 Examples:
 
