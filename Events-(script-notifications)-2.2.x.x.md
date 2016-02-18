@@ -124,13 +124,16 @@ The route that is being called.
 ##### $data
 The data being being fed into the controller.
 
+##### $data
+The data being being fed into the controller.
+
 #### Return
 If you return the data it will stop any other actions that are
 ### View
 
 Input Parameters
 
-Veiw
+View
 the view being loaded
 
 data
