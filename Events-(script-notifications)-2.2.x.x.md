@@ -112,7 +112,7 @@ The route that is being called.
 The data being being fed into the controller.
 
 #### Return
-If you return the data it will stop any other actions that are 
+If you return the data it will stop any other event actions that are set to be called.  
 
 ### Model
 
