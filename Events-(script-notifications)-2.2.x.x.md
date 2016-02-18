@@ -116,6 +116,16 @@ If you return the data it will stop any other actions that are
 
 ### Model
 
+#### Parameters (2)
+
+##### $route
+The route that is being called.
+
+##### $data
+The data being being fed into the controller.
+
+#### Return
+If you return the data it will stop any other actions that are
 ### View
 
 Input Parameters
